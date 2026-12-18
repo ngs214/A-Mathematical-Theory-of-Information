@@ -1,0 +1,7 @@
+# Local Lean builds and regenerated audit logs
+lean/.lake/
+lean/.check/
+lean/logs/
+lean/**/__pycache__/
+lean/**/*.olean
+lean/**/*.ilean

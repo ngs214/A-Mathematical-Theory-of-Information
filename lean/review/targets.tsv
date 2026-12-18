@@ -1,0 +1,62 @@
+number	environment	title	label	file	line	end_line	obligation	status	lean_declarations	semantic_review	evidence
+P1	proposition	The four-point channel and a noiseless bit	prop:four-point-lists	sections/substitution.tex	19	29	prove_all_parts	UNCHECKED			
+D1	definition	Substitutability	def:substitutability	sections/substitution.tex	89	100	define_and_check	UNCHECKED			
+L1	lemma	Recursive substitution	lem:recursive	sections/substitution.tex	113	121	prove_all_parts	UNCHECKED			
+D2	definition	Simulation overlap and substitution loss	def:overlap	sections/substitution.tex	256	263	define_and_check	UNCHECKED			
+T1	theorem	Substitution and guessing	thm:operational	sections/substitution.tex	294	319	prove_all_parts	UNCHECKED			
+C1	corollary	Comparison of experiments {\cite{Blackwell1953,lecam1964}}	cor:experiment	sections/substitution.tex	424	431	prove_all_parts	UNCHECKED			
+L2	lemma	A symmetric target	lem:orbit	sections/substitution.tex	461	469	prove_all_parts	UNCHECKED			
+D3	definition	Incremental guessing cost	def:guessincrement	sections/measurement.tex	69	85	define_and_check	UNCHECKED			
+P2	proposition	The cost of extending a search	prop:insertion	sections/measurement.tex	111	127	prove_all_parts	UNCHECKED			
+T2	theorem	Scalar aggregation	thm:aggregation	sections/measurement.tex	251	258	prove_all_parts	UNCHECKED			
+P3	proposition	Two-cost aggregation	thm:twocosts	sections/measurement.tex	327	335	prove_all_parts	UNCHECKED			
+L3	lemma	Finite harmonic bound	lem:harmonic	sections/measurement.tex	515	532	prove_all_parts	UNCHECKED			
+T3	theorem	The cost of an independent task	thm:increment	sections/measurement.tex	536	550	prove_all_parts	UNCHECKED			
+T4	theorem	Information density from paired ranks	thm:density	sections/measurement.tex	649	661	prove_all_parts	UNCHECKED			
+C2	corollary	Joint guessing and the chain rule	cor:guesschain	sections/measurement.tex	692	711	prove_all_parts	UNCHECKED			
+C3	corollary	Recovery of a finite experiment	cor:recover-experiment	sections/measurement.tex	898	902	prove_all_parts	UNCHECKED			
+T5	theorem	Binary guessing at one order	thm:binary-recovery	sections/measurement.tex	920	932	prove_all_parts	UNCHECKED			
+P4	proposition	Scores attainable with one encoder	prop:simultaneous-values	sections/composition.tex	24	32	prove_all_parts	UNCHECKED			
+D4	definition	Common representation	def:common	sections/composition.tex	83	91	define_and_check	UNCHECKED			
+L4	lemma	Reduction to answer tables	lem:table-reduction	sections/composition.tex	116	119	prove_all_parts	UNCHECKED			
+D5	definition	Compatibility	def:compatibility	sections/composition.tex	152	159	define_and_check	UNCHECKED			
+P5	proposition	Criteria for compatibility	prop:compatibility-criteria	sections/composition.tex	181	210	prove_all_parts	UNCHECKED			
+T6	theorem	Local and global compatibility	thm:tree	sections/composition.tex	272	282	prove_all_parts	UNCHECKED			
+D6	definition	Increment in decision value	def:decision-increment	sections/composition.tex	328	334	define_and_check	UNCHECKED			
+D7	definition	Sufficient supplements and realization radius	def:supplement-profiles	sections/composition.tex	379	390	define_and_check	UNCHECKED			
+E1	example	The triangle	ex:triangle	sections/composition.tex	400	447	verify_example	UNCHECKED			
+P6	proposition	From a single dilution to arbitrary mixtures	prop:single-dilution	sections/observations.tex	67	85	prove_all_parts	UNCHECKED			
+C4	corollary	Two boundary extensions	cor:boundary-extensions	sections/observations.tex	120	128	prove_all_parts	UNCHECKED			
+P7	proposition	A finite test for equivalence	prop:hellinger-grid	sections/observations.tex	214	225	prove_all_parts	UNCHECKED			
+P8	proposition	Conditional mutual information	prop:conditional-slope	sections/observations.tex	263	276	prove_all_parts	UNCHECKED			
+L5	lemma	Equivalence on the surviving states	lem:branch-cancellation	sections/observations.tex	342	348	prove_all_parts	UNCHECKED			
+T7	theorem	Independent factorization and cancellation	thm:observation-cancellation	sections/observations.tex	384	409	prove_all_parts	UNCHECKED			
+C5	corollary	Division of experiments	cor:experiment-quotient	sections/observations.tex	499	512	prove_all_parts	UNCHECKED			
+P9	proposition	Composition of decision values	prop:channel-operations	sections/operations.tex	39	50	prove_all_parts	UNCHECKED			
+C6	corollary	The algebra of information	cor:information-semiring	sections/operations.tex	71	76	prove_all_parts	UNCHECKED			
+P10	proposition	Change of background	prop:background	sections/operations.tex	136	146	prove_all_parts	UNCHECKED			
+L6	lemma	Range of a simulation	lem:range	sections/operations.tex	238	248	prove_all_parts	UNCHECKED			
+E2	example	A ternary erasure	ex:ternary-return	sections/operations.tex	276	295	verify_example	UNCHECKED			
+P11	proposition	Two minimal supplements	prop:two-supplements	sections/operations.tex	324	332	prove_all_parts	UNCHECKED			
+L7	lemma	Comparison with references	lem:reference	sections/comparisons.tex	12	27	prove_all_parts	UNCHECKED			
+P12	proposition	Range of scalar measures	prop:additive-range	sections/comparisons.tex	42	60	prove_all_parts	UNCHECKED			
+T8	theorem	Scalar completeness under exact substitution	thm:exact	sections/comparisons.tex	118	134	prove_all_parts	UNCHECKED			
+P13	proposition	From guessing to simulation	cor:list-sim	sections/comparisons.tex	206	211	prove_all_parts	UNCHECKED			
+L8	lemma	Two tails of the same law	lem:window	sections/comparisons.tex	285	298	prove_all_parts	UNCHECKED			
+L9	lemma	Rank thresholds	lem:threshold	sections/comparisons.tex	331	355	prove_all_parts	UNCHECKED			
+D8	definition	First-order substitution	def:first	sections/capacity.tex	14	25	define_and_check	UNCHECKED			
+T9	theorem	Scalar completeness under first-order substitution	thm:first	sections/capacity.tex	37	61	prove_all_parts	UNCHECKED			
+C7	corollary	Prediction without extra bits	cor:original-budget	sections/capacity.tex	117	130	prove_all_parts	UNCHECKED			
+L10	lemma	From a law of optima to one guess	lem:score-transfer	sections/capacity.tex	160	166	prove_all_parts	UNCHECKED			
+T10	theorem	Two guessing scores are necessary and sufficient	thm:two-scores	sections/capacity.tex	206	217	prove_all_parts	UNCHECKED			
+P14	proposition	A uniform change of order	prop:moving	sections/capacity.tex	307	313	prove_all_parts	UNCHECKED			
+T11	theorem	A guessing criterion for reversibility	thm:criterion	sections/capacity.tex	332	350	prove_all_parts	UNCHECKED			
+L11	lemma	Direct sums, products and rounding	lem:products	sections/capacity.tex	405	418	prove_all_parts	UNCHECKED			
+C8	corollary	Transmission and simulation of a memoryless channel	cor:shannon	sections/capacity.tex	455	467	prove_all_parts	UNCHECKED			
+T12	theorem	The attainable interval	thm:attainable-interval	sections/conclusion.tex	69	75	prove_all_parts	UNCHECKED			
+C9	corollary	Recovery of all insertion prices	cor:prices	sections/app_measurement.tex	146	155	prove_all_parts	UNCHECKED			
+C10	corollary	A finite boundary test	cor:hellinger-boundary	sections/app_observations.tex	171	178	prove_all_parts	UNCHECKED			
+E3	example	A bounded set of tests	ex:bounded	sections/app_limits.tex	44	78	verify_example	UNCHECKED			
+E4	example	One diverging offset	ex:diverging	sections/app_limits.tex	80	88	verify_example	UNCHECKED			
+P15	proposition	Two tests of a code	prop:dual-threshold-tests	sections/app_spectrum.tex	25	33	prove_all_parts	UNCHECKED			
+C11	corollary	Information spectra	cor:spectrum	sections/app_spectrum.tex	63	74	prove_all_parts	UNCHECKED			

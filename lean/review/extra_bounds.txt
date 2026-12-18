@@ -1,0 +1,19 @@
+app_measurement|58-67|PROVED|Rank.Sharp.exponent_H|上确界中的 2 的调和对数次幂严格还原 h(Nd)/h(N)。
+app_measurement|81-86|PROVED|Rank.Sharp.three_branches Rank.Sharp.pair_state|直接核对同一试验的三元联合律及 X 均匀性，保留两个异号分支的精确质量。
+app_measurement|90-91|PROVED|Rank.Sharp.light_defect_bound|误报时给出 (d−1)/(εNd) 到缺陷指数的原始不等式，不依赖并列次序。
+app_measurement|93-99|PROVED|Rank.Sharp.near_unshifted|任意两套排序下，未减一指数期望的两条等式，含缺陷指数和的中间式。
+app_measurement|107-112|PROVED|Rank.Sharp.first_floors|首位缺陷为零时倒数、名次、逐项下整和、比值和全相等。
+app_measurement|126-128|PROVED|Rank.Sharp.light_steps|按原文实数条件给出轻符号严格秩界、误差对数精确式和大于一。
+composition|37-42|PROVED|Scale.distanceSq Scale.projection_inner Scale.projection_le Scale.nearest_separator|最近点取得、逐坐标在原向量以下、投影内积非正、按非负差归一得到严格分离题权。
+substitution|470-473|PROVED|Symmetry.trim_dot Symmetry.trim_cost Symmetry.norm_bounds Symmetry.permute_cost|任意非负对偶矩阵遮去支撑外部分，目标配对不变且资源值和范数不增。任意同时置换行、列保持资源值。
+substitution|473-477|PROVED|Symmetry.H_convex Symmetry.N_convex Symmetry.avg_target Symmetry.avg_invariant Symmetry.avg_shape Symmetry.dual_average Symmetry.scalar_max|矩阵有限混合的凸性。任意最优对偶矩阵经支撑截断和群平均仍为最优且正支撑上为 u/|S|，标量最大化再得损失。
+measurement|264-269|PROVED|Agg.single_duplicate Agg.ones_normalized|在任意左右上下文中复制单项时增量落在 0 与 b 之间，正负两种 b 下单位元素表的 S 均为长度。
+measurement|272-274|PROVED|Agg.rational_replacement Agg.rational_sum|以 A、B 两公理证明有理数幂的单项与指定正权的若干副本同分，列表分数为相应有理数和。
+app_measurement|32-34|PROVED|Rank.Sharp.z_sign|把一般符号结论特化到有限正支撑 μ 与 ν，明确 ρ>0 和 −1<ρ<0 下的 1+ρ 阶幂和方向。
+substitution|334-337|PROVED|Scale.Shortfall.H_cont Scale.Shortfall.N_cont Scale.Shortfall.joint_floor Scale.Shortfall.raw_continuous Scale.Shortfall.compact_max Scale.Shortfall.task_compact Scale.Shortfall.compact_decision|固定观察和回答字母表时，直接成功率至少为回答数倒数，决策与归一化猜测目标连续并在紧集上取到最大值。
+substitution|345-354|PROVED|Scale.Shortfall.entries Scale.Shortfall.region Scale.Shortfall.direct_sim Scale.Shortfall.region_iff Scale.Shortfall.loss_iff dominate_iff|M018 的逐项支配等价于允许的最优损失界。可行域精确为 tC+εD，C 来自一个共享模拟，D 是任意直接回答信道，包括零容差。
+substitution|355-360|PROVED|Scale.Shortfall.geometry Scale.Shortfall.region_min Scale.Shortfall.residual Scale.Shortfall.cost Scale.Shortfall.square_deriv Scale.Shortfall.path_deriv Scale.Shortfall.derivative_nonnegative Scale.Shortfall.normalized|在具体非空紧凸域最小化逐元正部的平方和。沿可行线段的导数为 −2 倍内积，右侧最小性迫使它非负。残差非零时除以总质量得到联合律。
+substitution|361-367|PROVED|Scale.Shortfall.support_max Scale.Shortfall.normalized_supporting Scale.Shortfall.joint_witness|M019 在同一最小点和同一联合律下给出 tG_A+εG_X、最大配对、该点配对三者相等，严格小于与 Bd 的配对且后者不超过 G_B。
+substitution|368-374|PROVED|Scale.Shortfall.residual_gap Scale.Shortfall.normalized_gap Scale.Shortfall.joint_witness|M020 的严格间隙等于正部平方和除以正部总质量，因而真实归一化猜测损失严格大于 ε。
+substitution|374-378|PROVED|Scale.Shortfall.vanishing Scale.Shortfall.grouped_cover Scale.Shortfall.guess_bound_iff Scale.Shortfall.residual_route Scale.Shortfall.group_loss Scale.Shortfall.group_injective Scale.Shortfall.constant_target|按最后一个最大值取 ε，对每个 d 所有最小点残差为零且支配成立。任意分组损失不增，任意单射保持。目标常量时任意信道猜中率为一。
+substitution|399-406|PROVED|Scale.Shortfall.separating_matrix Scale.Shortfall.finite_duality|固定目标时所有非负矩阵的配对界与逐项支配等价，若不可行则取未归一化的最小残差作为严格分离矩阵。

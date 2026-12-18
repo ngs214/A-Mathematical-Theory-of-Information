@@ -2,7 +2,7 @@
 
 Yihan Nie · 18 December 2026 · *To Claude E. Shannon*
 
-[Interactive website](https://ngs214.github.io/A-Mathematical-Theory-of-Information/) · [中文网站](https://ngs214.github.io/A-Mathematical-Theory-of-Information/zh.html) · [Read the paper](A-Mathematical-Theory-of-Information.pdf) · [LaTeX source](A-Mathematical-Theory-of-Information-source.zip) · [BibTeX](citation.bib)
+[Interactive website](https://ngs214.github.io/A-Mathematical-Theory-of-Information/) · [Lean 4 proofs](https://ngs214.github.io/A-Mathematical-Theory-of-Information/proofs.html) · [中文网站](https://ngs214.github.io/A-Mathematical-Theory-of-Information/zh.html) · [中文证明索引](https://ngs214.github.io/A-Mathematical-Theory-of-Information/proofs-zh.html) · [Read the paper](A-Mathematical-Theory-of-Information.pdf) · [LaTeX source](A-Mathematical-Theory-of-Information-source.zip) · [BibTeX](citation.bib)
 
 [![A Mathematical Theory of Information](preview.png)](https://ngs214.github.io/A-Mathematical-Theory-of-Information/)
 
@@ -20,6 +20,26 @@ What must be preserved when the question is still unknown? The paper starts with
 | Why Shannon capacity? | 56–58 |
 
 Open [index.html](index.html) or [zh.html](zh.html) in a browser after downloading the repository. The interactive examples run locally without a build step. All page references use the 70-page author preprint.
+
+## Lean 4 formalization
+
+[Browse the 61 numbered entries](https://ngs214.github.io/A-Mathematical-Theory-of-Information/proofs.html) · [Lean project](lean/) · [Download source](https://ngs214.github.io/A-Mathematical-Theory-of-Information/lean/releases/submission.zip) · [Source and audit logs](https://ngs214.github.io/A-Mathematical-Theory-of-Information/lean/releases/complete.zip) · [Checksums](lean/releases/SHA256SUMS)
+
+The [proof browser](https://ngs214.github.io/A-Mathematical-Theory-of-Information/proofs.html#T1) connects each result to its PDF page, Lean types, source files and axiom dependencies. The [extended index in Chinese](https://ngs214.github.io/A-Mathematical-Theory-of-Information/lean/review/index.html) also covers unnumbered claims and displayed formulas. The formalization uses the exact LaTeX archive listed in [SHA256SUMS.txt](SHA256SUMS.txt).
+
+Two clean builds checked all 337 modules with Lean 4.19.0 and pinned mathlib dependencies. The recursive [axiom audit](lean/verification.txt) found only `propext`, `Classical.choice` and `Quot.sound`. Lean verifies the formal statements. Language models helped write the proofs and compare the formalization with the paper. The full download includes the review notes, build logs and declaration audits for independent inspection.
+
+With Lean 4.19.0, Lake and Python 3.10+ on Linux or WSL, run the following from the repository root.
+
+```bash
+cd lean
+lake exe cache get
+lake build
+python3 scripts/rebuild.py local
+python3 scripts/verify.py local
+```
+
+See the [reproduction guide](lean/README.md) for the public dependency cache option. The full download includes the original logs for both builds.
 
 ## Rebuilding the paper
 

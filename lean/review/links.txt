@@ -1,0 +1,61 @@
+P1|PROVED|four_point_lists OptimalLists top_bound budget|任意有限随机种子的成功率上界。单个编码器在全部预算下取得，预算零也成立。Fin M 从零开始，严格小于 2L 实现 min(M,2L)。
+D1|DEFINED|Obs.Family Obs.same Obs.classes Obs.Q Obs.determines Interchange.Family Interchange.exact_class Interchange.specializes|答案字母表随延续变化，比较整个输出律。
+L1|PROVED|Interchange.Closed Interchange.recursive Interchange.minimal Obs.Closed Obs.closure_preserves Obs.recursive Obs.minimal Obs.successive Obs.two_args Obs.merged|前置族包含复合延续，允许同一答案律的类型传输。唯一映射定义在实际商类上。
+D2|DEFINED|Sim overlap loss common loss_game worst_eq tv_common drawLaw draw_sim sim_mix|先取模拟再最坏输入，独立证明两层极值可达和单位价格的总变差。
+T1|PROVED|operational unrestricted unit_price restrict_full prior_pos direct H_attain through loss_game|任意有限非空 V 取 Fin k 即原文。策略各自极大化，联合分布非负含零行，V 不少于输出数时恢复未分组损失。
+C1|PROVED|Bayes.mix Bayes.game Bayes.comparison Bayes.achieves|固定状态且仅输出后处理。最小误差、奖励最大值和零误差判据。
+L2|PROVED|Symmetry.orbit_overlap Symmetry.ratio Symmetry.sim_sym|实际编码译码吸收群置换。正支撑轨道上的概率成比例，未要求资源有对称性。
+D3|DEFINED|Rank.C Rank.condCost Rank.increment Rank.increments Rank.U Rank.restrictLaw Rank.disintegrate|在正支撑上排序。独立辅助固定后才按不同观测排序。先平均矩再取对数。
+P2|PROVED|Agg.C_min Agg.insertion Agg.curve_min Agg.C_extension|任意非负权与正时间。列表位置区分重复项，极小值取得，保留单项和任意扩展。
+T2|PROVED|Agg.scalar Agg.scalar_order|b 非零且可正可负。分别核查公理 A B 与非零 a 下的保序替代版。
+P3|PROVED|Agg.twoCosts Agg.term_ratio Agg.Z_order Agg.Z_exchange|正二元列表，局部单侧上界，阶数存在唯一、两种乘幂写法及交换等式。
+L3|PROVED|Rank.harmonic_rank Rank.harmonic_aux Rank.harmonic_equality Rank.harmonic_strict|逐阶 r>-1，零阶单列。含 N=1 等号必要充分和 M,N>1 的严格性。
+T3|PROVED|Rank.all_order_sup Rank.extremizer_formula Rank.all_order_bound Rank.all_order_lim Rank.increments_zero Rank.increments_range|含 −1 切换、有限截断、单点集和半开值域。后验族取实际 obs 和 post。若 M>1 取实现最大支撑的行。
+T4|PROVED|Rank.paired_ranks Rank.paired_Lr Rank.orders Rank.err_eq|同一辅助标签。有限界用自然对数 ln d，保存量和信息密度用底二。对所有并列处理及实数 r≥1。
+C2|PROVED|Rank.chain_L1 Rank.chain_entropy Rank.chain_finite Rank.telescope Rank.R_zero|同一辅助和空前缀，末项条件支撑上界。元组以列表保存。
+C3|PROVED|Rank.experiment_recovery Rank.supplies_of_same|满支撑先验，按输出律后处理，包含零列。
+T5|PROVED|Rank.binary_open Rank.binary_finite Rank.binary_inf Rank.binarySuccess_eq Rank.binary_finite_opt|有限阶允许非空开集及文中立方体，保留共同背景和满支撑先验。无限阶单独从一猜恢复。
+P4|PROVED|simultaneous component_score weighted_dot sim_mix|任意问题各自答案字母表。一个模拟方案生成整张表，按题投影。证明允许任意实收益和分数。
+D4|DEFINED|Tables.Common Tables.support Tables.Supplies|K 仅依赖状态，保留题目相关支持。
+L4|PROVED|Tables.reduction Tables.marginal Tables.independently|独立抽各列，反向读列，检查生成核仅依赖表征。
+D5|DEFINED|Tables.Compatible Tables.Admits Tables.Equivalent|逐支持集存在双向随机核，表征空间可变。
+P5|PROVED|Tables.criteria Tables.minimum Tables.family_criterion Tables.optimal_compatible|四个条件与最小值判别。零质量事件和未用答案分别处理。
+T6|PROVED|Tables.exact_obstruction Tables.local_global Tables.join_compatibility Tables.join_iff_cuts Tables.no_tree|任意有限实验的双向条件。逐状态连通与删边条件等价。反例保留同一严格正有理向量、任意接近均匀、行互异。
+D6|DEFINED|Profile.increment Profile.chain Profile.cancel Scale.eval Bayes.eval|固定状态实验与一般信道分开，每一矩阵在同一背景下取差。
+D7|DEFINED|Profile.sufficient Profile.discrepancy Profile.radius Profile.radius_eq Scale.exact_gain Bayes.exact_gain Scale.supplements_eq|同一个补充对所有任务有效，半径为下确界。信道用联合编解码，实验在相同状态上独立。
+P9|PROVED|Scale.compose_values Scale.gain_eq Scale.response_N|任意实矩阵，限制行不重新归一，保留空部分。
+C6|PROVED|Scale.Algebra.cls_eq Scale.Algebra.cls_le Scale.Algebra.ordered Scale.Algebra.tag_add Scale.Algebra.one_ref|相互模拟的商，另加零。核对半环实例和保序。
+P10|PROVED|Scale.change_background Scale.product_loss|两种拆分、交互项对称和最大损失上界。
+L6|PROVED|Scale.simulation_range Scale.overlap_bound Scale.a_tag Scale.r_tag|最小平均像大小取得，标签分离，正质量样本用循环窗口截断。
+E2|PROVED|Scale.ternary_erasure Scale.borrow_E|三输入四输出、擦除一半。四索引协议保存联合分布。
+P11|PROVED|Scale.two_minimal Scale.bit_cancel|两个上集的并，两个不可比极小类，无最小元。
+L7|PROVED|Scale.Ref.interval Scale.Ref.criterion Scale.Ref.dense_gap|上下非空，稠密时严格间隙含标尺，后半另需端点可达。
+P12|PROVED|Scale.scalar_range Scale.integer_tails Scale.Shift.fiber_volume Scale.Shift.grid_marginal Scale.Shift.actual_map Scale.Shift.rotated_bound|真实模拟关系下两段值域和弱条件，逐 n 误差及极限，有限耦合与连续均匀随机移位均已验证。
+T8|PROVED|Scale.scalar_exact Scale.untagged_closed Scale.tag_product_eq Scale.noiseless_cal Scale.complete_unique|保留任意大整数闭性，类内标尺与全体加性函数分开。
+P13|PROVED|Scale.list_sim Scale.pm_best Scale.code_upper|正整数消息与模拟预算，逐一比较实际最优成功率。
+L8|PROVED|Scale.window Scale.window_values_all Scale.window_values Scale.law_tail Scale.law_total|在自然数上由尾差构造归一律，严格和非严格端点分开。
+L9|PROVED|Scale.rank_four Scale.Z_iff Scale.threshold_eq Scale.rank_two|有限长度四式和两组渐近判别均保留不等式方向，门槛处未断言收敛。
+D8|DEFINED|Scale.First Scale.FirstEquiv Scale.ref Scale.reversibleAt Scale.reversibleClass Scale.First.trans|从任意随 n 变化的有限非空信道出发。索引额外允许 n=0，不影响极限。
+T9|PROVED|Scale.Domain.interval Scale.Domain.scalar_first Scale.first_concentrate Scale.rate_references Scale.Ctx Scale.Csim Scale.shift_upper Scale.shift_lower|按可靠消息序列极限下确界的上确界与模拟序列极限上确界的下确界，使用扩展实数。只在类结论假设模拟率有限。
+T12|PROVED|Block.success Block.lower Block.upper Block.step Block.W_product Block.simulation Block.attainable_interval Block.interval_and_rate Block.interval_domain Block.both_rates|从实际编解码到两侧覆盖界、步长、含端点的收敛和每块正预算。另证与速率一的标尺和四点信道序列双向替代。
+C9|PROVED|Agg.insertion_prices Agg.recovery Agg.mean_area Agg.isometry|粗观测为细观测的函数，联合秩共享辅助。面积采用底二对数价格坐标。
+C4|PROVED|Obs.boundary_choice Obs.Stable.group|从逐次合并和重排到满射，两个选择全局一致。只对原文指定的支撑延伸族。
+C10|PROVED|Obs.boundary_test Obs.probe_recover Obs.finite_boundary|直接从 P6 的单次稀释假设到每个坐标和有限探针的边界双向判据。
+P7|PROVED|Rank.finite_test Rank.hellinger_grid|每个实验分别限制正比例方向个数，使用同一个网格，不要求合并方向数小于 m。
+L5|PROVED|Rank.branch_cancellation|同一 K，分支允许空支撑。正反向分别使用乘积与有标签的随机核。
+E1|PROVED|Triangle.all_overlaps Triangle.desired Triangle.gains Triangle.lower Triangle.forward_row Triangle.backward_row Triangle.radius_triangle|三条边重叠、两个任务及所有补充的下界，保留边的双向方案实现半径十分之一。
+P14|PROVED|Rank.moving Rank.moving_fixed Rank.harm_words_le Rank.moving_error|重复标签按输入聚合，含零阶偏移，所有 t 小于正块长。显式谐和数误差趋于零。
+T11|PROVED|Scale.criterion Scale.upper_end Scale.lower_end Scale.clip_spec Scale.split_moment Scale.encoder_concentration Scale.first_of_moving|先取块长极限再取偏移极限，速率可无穷。任意无界正实集合，任一固定测试偏移上的任意近优编码器，含零速率。
+P15|PROVED|Scale.two_tests Scale.TestInequalities|同一先验下两种统计量的直接与反向界，另列进一取整的较强版本。
+C11|PROVED|Scale.information_spectra Scale.lowSup Scale.highSup|信息密度及实际名次各给发射、模拟两式，允许并列规则和随块长变化的先验。
+P8|PROVED|Rank.conditional_slope Rank.state_slope Rank.conditional_chain|任意先验仅正支撑贡献。右导数、粗化条件似然比和进一步观察链式法则。
+C7|PROVED|Scale.Prediction.original_budget Scale.Prediction.budget_prediction Scale.Prediction.D_limit Scale.Prediction.width_limit Scale.Prediction.band Scale.Prediction.fill|真实分数，任意非空题族。附录两个精确公式允许无界预测器，外层误差用扩展实数。先固定扰动再取块长极限。D true 是半宽，另证整宽极限。
+L10|PROVED|Scale.Score.score_transfer Scale.Score.prior Scale.Score.scaled Scale.Score.hidden_value Scale.hide_level Scale.Score.reveal Scale.Score.omegaF|保留原文模连续度及有限长度常数。退化处分母为零时取均匀先验。通过逐输出最优解码证明与 H 同义。
+L11|PROVED|Scale.products Scale.Dp_ref Scale.Dp_direct Scale.Dp_product Scale.rounded_gap Scale.cap_one Scale.at_cap|任意正阶，含一阶。输入分布不限支撑，取整需严格标签数条件，极限在 p 趋于 1 时成立。
+C8|PROVED|Scale.shannon Scale.strict_code Scale.good_codes Scale.capacity_order Scale.iid_first Scale.Below Scale.Above|有限信道逐次独立使用，一阶等价外另证严格上下侧任意码的结论。平均传输成功与最坏行模拟误差分开。
+T7|PROVED|Rank.independent_factorization Rank.existence Rank.forest_iff Rank.incidence_join Rank.stars_join Rank.forest_inter Rank.cycle Rank.merged Rank.uniqueness Rank.cancels_iff Rank.unique_factorization Rank.strict_comparison|删除零列、合并正比例列后的二分图以无重复顶点路径定义圈。多项等价和严格反例。存在性用各分支恒定的映射构造独立实验。
+T10|PROVED|Scale.Score.two_scores Scale.Score.one_insufficient Scale.Score.unknown Scale.Score.recover Scale.Score.first_zero Scale.Score.score_window Scale.Score.moments Scale.Score.eps_limit Scale.Score.denom_pos Scale.Score.unknown_detector|阈值浓度由一阶替代双向给出。任意固定实收益矩阵序列与任意正率都构造同分且任何率不可逆的序列。恢复含零率。
+P6|PROVED|Obs.single_dilution Obs.criterion Obs.Param.score Obs.boundary_choice|已核单一内部稀释概率，等分保持的一阶条件，表示唯一、所有混合仿射和后处理单调。
+C5|PROVED|Rank.multiplication Rank.multiplication_formula Rank.inverse_class Rank.division Rank.division_law|实验商类上的实际序同构，取任意逆像代表，充分补充上集、零半径和连续除法。
+E3|PROVED|Scale.bounded_example Scale.bounded_tests Scale.branch_Gamma Scale.branch_Dp|任意 0<R<K 和有限 T。区间内参数给出的两个分支，严格不同的速率及每个固定正偏移下极限。
+E4|PROVED|Scale.diverging Scale.rare_moment Scale.erasing_sim|对任意趋于正无穷的序列证极限。有限长度界只要求当块偏移为正，包含 t 小于块长和次线性两种情形。

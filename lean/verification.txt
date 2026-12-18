@@ -1,0 +1,22 @@
+clean03 verified 337 modules 5860 records 5838 distinct names 3684 external modules
+submission verified 337 modules 5860 records 5838 distinct names 3684 external modules
+Build evidence matches byte for byte for both declaration logs.
+Direct Lean.collectAxioms matches for all 5860 declarations.
+Offline index agrees with the reviewed source tables.
+Links verified 61 numbered {'PROVED': 277, 'BACKGROUND': 54, 'REUSE': 132, 'DEFINED': 3} other rows 645 passages 260 displays
+These checks confirm the recorded links. Natural-language equivalence requires separate review.
+DOM simulation passed 787 entries 1405 different linked declarations. Search, panel text and Lean file targets checked.
+Readable Lean signatures verified for all 296 numbered links.
+Explicit intermediate formula links checked.
+Archive entries 390 verified against unpacked working files.
+Formal lines 35170 including 3837 blank
+Status {'PROVED': 53, 'DEFINED': 8}
+Linked declarations 1405
+clean03 warnings 52
+clean03 sha256 7cfb53433ed402033fbb20792e1713a54b2eb2de3ebb8119c2496f166771bf88 5769a48c99aae9a25fcc3ee22e81538ca9dbdbf92191c43f4cb4309589c72a35 8c3ec8cda0a1edca916e64f10c245abf6c2ab33ce5c6925aa6f6a63758ad7ed8
+submission warnings 52
+submission sha256 7cfb53433ed402033fbb20792e1713a54b2eb2de3ebb8119c2496f166771bf88 5769a48c99aae9a25fcc3ee22e81538ca9dbdbf92191c43f4cb4309589c72a35 8c3ec8cda0a1edca916e64f10c245abf6c2ab33ce5c6925aa6f6a63758ad7ed8
+SHA256 releases/submission.zip 3cfa37aa02c48885d8ead89c1f419763fed86844044e2515dd19001bb0ba7881
+SHA256 logs/direct/all.jsonl 8d6a379f59bdb09d348f9ed1b84a7d7340dac93608807bbf7ac0a8f78060762f
+SHA256 lake-manifest.json 1d68a9432a79152beccfd62e3155c6a79458ba45bb2c7f662695202a6308274d
+SHA256 Information.lean 07c8c2760dcee765ac9e3b8f99afff2bde82cbf025accab50bab638f13cb3455

@@ -1,0 +1,68 @@
+.reader-intro,.reader,.evidence{display:grid;gap:5%}
+.reader-intro{grid-template-columns:1fr auto;align-items:center;padding:46px 0 35px}
+.reader-intro h1,:lang(zh) .reader-intro h1{font-size:clamp(40px,4.6vw,66px);margin:14px 0}
+.reader-intro p,.note,.evidence p{color:var(--quiet);text-wrap:pretty}
+.reader-intro p{font:20px/1.45 var(--serif)}
+:lang(zh) .reader-intro p{font-size:18px}
+.reader{grid-template-columns:minmax(270px,30%) minmax(0,1fr);border-top:1px solid var(--ink);align-items:start;padding:30px 0 65px}
+.directory{position:sticky;top:20px}
+.searchbox,.filters,.entry-meta,.declaration-header,.resources a,.entry-foot{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.searchbox{background:#fff;border:1px solid var(--line);border-radius:4px;padding:0 14px}
+.searchbox:focus-within{outline:2px solid var(--accent)}
+.searchbox input{outline:none;border:none;background:transparent;font:14px var(--sans);width:100%;height:44px;min-width:0;color:var(--ink)}
+.filters{padding:12px 3px 13px 0;min-height:54px}
+.filters select{font:550 14px var(--sans);padding:5px 4px 5px 0;border:0;background:none;color:var(--ink);cursor:pointer}
+#count,.label,.axioms,.entry-foot,.english-title{color:var(--quiet);font-size:13px}
+#entries{position:relative;max-height:calc(100vh - 145px);overflow:auto;border-top:1px solid var(--line);scrollbar-width:thin}
+#entries a{display:grid;grid-template-columns:35px 1fr;align-items:baseline;gap:8px;padding:12px 11px;font:400 17px/1.35 var(--serif);border-bottom:1px solid var(--line)}
+#entries a:focus-visible{outline-offset:-2px}
+#entries a span:first-child{font:13px var(--mono);color:var(--accent)}
+#entries a[aria-current]{background:#ecebe3;color:var(--accent);box-shadow:inset 3px 0 var(--accent)}
+#entry{min-width:0;scroll-margin:24px;padding-top:4px}
+#entry:focus{outline:none}
+#entry h2{font-size:clamp(31px,3vw,46px);margin:10px 0 8px;text-wrap:balance}
+:lang(zh) #entry h2{letter-spacing:0}
+#entry .tag{margin:0;font-size:14px}
+.entry-meta,.entry-foot,.source-link{font:520 14px var(--sans);color:var(--accent)}
+.entry-meta a:hover,.entry-foot a:hover,.source-link:hover,.resources a:hover{text-decoration:underline;text-underline-offset:3px}
+.label{font:12px/1.6 var(--mono);overflow-wrap:anywhere;margin-top:10px}
+.english-title{font:20px/1.4 var(--serif)}
+.note{line-height:1.8;font-size:15px;margin-top:14px}
+.declaration-header{margin:22px 0 6px}
+#entry summary{display:flex;justify-content:space-between;font:500 15px/1.6 var(--mono);padding:14px 3px;letter-spacing:0;gap:8px;overflow-wrap:anywhere}
+#entry summary:after{content:'+';font:22px/1 var(--sans)}
+#entry [open] summary:after{content:'−'}
+#entry code, .evidence code{font-family:var(--mono)}
+.signature pre{padding:16px 18px;background:#eeeee7;white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.7 var(--mono)}
+.source{margin:-2px 0 12px;overflow-wrap:anywhere}.source-link{font-size:13px}
+.axioms{margin:10px 0 18px;overflow-wrap:anywhere}
+.axioms strong{font-weight:550;color:var(--ink)}
+.entry-foot{margin-top:22px;flex-wrap:wrap}
+.evidence{grid-template-columns:1.2fr 1fr;gap:7%}
+.evidence p{font-size:15px;line-height:1.75;margin-bottom:14px}
+.resources a{padding:15px 0;border-bottom:1px solid var(--line);font-size:15px}
+.resources a:first-child{border-top:1px solid var(--line)}
+.resources span{font-size:13px;color:var(--quiet)}
+footer div a{display:inline}
+@media(max-width:800px){
+ .reader-intro,.reader,.evidence{grid-template-columns:minmax(0,1fr);gap:24px}
+ .reader-intro{padding:32px 0 24px}
+ .reader{padding:22px 0 45px}
+ .directory{position:static}
+ #entries{max-height:155px}
+ #entries a{padding:9px 12px;font-size:16px}
+ #entry{padding-top:10px;border-top:1px solid var(--ink)}
+ #entry summary{font-size:14px}
+ .signature pre{font-size:13px;padding:12px}
+ .reader-intro p{font-size:18px}
+ .filters{padding:6px 0;min-height:42px}
+ .entry-foot a{font-size:13px}
+}
+@media(max-width:480px){
+ .searchbox input{font-size:16px}
+ .reader-intro h1,:lang(zh) .reader-intro h1{font-size:36px}
+ h3{font-size:21px}.reset{font-size:12px}
+ .resources a{font-size:14px}.resources span{font-size:12px}
+ .resources .ic{width:15px}
+ .reader-intro .actions{gap:18px}
+}

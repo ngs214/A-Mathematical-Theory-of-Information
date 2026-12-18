@@ -1,0 +1,66 @@
+operations|5-12|PROVED|Scale.diagonal Scale.times Law.prod|共同输入沿对角线取独立乘积，坐标概率由定义相乘
+operations|14-37|PROVED|Scale.plus Scale.times Scale.rest Scale.response Scale.combine_gain Scale.times_gain|直和按状态划分、乘积编码器拆开、固定另一编码器后动作是响应表
+operations|39-64|REUSE|@P9 Scale.achieve|确定性策略达到最优，逐项增益给出两种运算
+operations|66-68|PROVED|Scale.plus_mono Scale.times_mono Scale.Algebra.cls_eq|模拟的两种运算保序并在商上良定义
+operations|71-88|REUSE|@C6 Scale.distrib Scale.plus_ge Scale.Algebra.zero_le Scale.Algebra.one_ref|可见分支的分配律、未用分支与两个单位
+operations|90-95|PROVED|Scale.Algebra.tag_mul Scale.Algebra.tag_add Scale.tag_law Scale.iid|商上 n 份直和与带标签乘积相同，独立重复使用有不同的递归定义
+operations|99-108|PROVED|Scale.dr Scale.dr_bdd Scale.dr_value Scale.rest_N Scale.response_N|量化任意有限行动集及行数上界，保留归一化的范数分解和响应表保范数
+operations|108-116|PROVED|Scale.dr_plus Scale.dr_times Scale.dr_context|限制距离在直和取最大、乘积取和，归纳单一变量位置表达式得到非扩张
+operations|118-131|PROVED|Scale.partition_gain Scale.partition_plan|以任意状态到标签函数表示可空分部，最大分部收益之和减原值
+operations|132-156|REUSE|@P10 Scale.opposite_interactions|两种顺序的总增益一致，边际变化对称，有正负两种可能
+operations|158-166|PROVED|Scale.visible Scale.visible_gain Scale.visible_value|随机可见支路，输入是各支路输入的元组，输出含支路标识
+operations|166-176|PROVED|Scale.halfMix Scale.together Scale.separate Scale.random_value|公平选择产生同时可用和恰一可用的两个比较对象
+operations|178-184|PROVED|Scale.interaction_eq Scale.interaction_extrema|交互量为两倍值差，遍历所有归一化非负任务的正负最大值实际取得
+operations|186-190|PROVED|Scale.reference_pm Scale.ref_increment Scale.opposite_interactions|两比特对四条及两条消息的先后增益，分别为四分之一与一半、一半与零
+operations|193-210|PROVED|Scale.cancel_single Scale.reference_sum Scale.sum_cancel|逐种子消去单个无噪声直和项，再归纳消去任意正符号数
+operations|212-221|PROVED|Scale.lower_iff Scale.upper_iff Scale.best_sep Scale.best_ge|传输与模拟计数，零差错码最大不交支撑族
+operations|223-235|PROVED|Scale.of_maps Scale.to_maps Scale.min_maps Scale.opt_realizes Scale.r_le|确定性随机映射的统一像大小和最小平均像大小，后者达到
+operations|238-267|REUSE|@L6 Scale.rank_ge Scale.subset_inclusion Scale.subset_truncate Scale.truncate_map Scale.reciprocal_bound Scale.r_tag|均匀抽取全部规定大小的子集，保留概率恰为 a/R，有限循环窗口给出另一构造
+operations|269-274|PROVED|Scale.times Scale.times_tag Scale.tag_law Scale.correlations_visible|归还要求逐对输入恢复联合独立分布，公平位重复的两个边缘正确但联合律不同
+operations|276-295|REUSE|@E2 Scale.emap_ok Scale.erasure_image Scale.borrow_E Scale.enum_E|擦除实验的两种随机映射、四索引借用模拟及两输出限制
+operations|299-302|REUSE|@C5|引用实验章节的商结论
+operations|304-308|PROVED|Scale.no_exact_division|乘一个比特后的零差错传输数恒偶，与三符号不等价但可用两比特模拟
+operations|310-322|PROVED|Scale.supplements Scale.supplements_eq Scale.returned Scale.minMember Scale.returned_example Scale.sufficient Scale.minimal Scale.least|任意目标的充分补充物及归还背景的特例，最小和最小元与 P11 的定义逐一等价
+operations|324-343|REUSE|@P11 Scale.bit_cancel Scale.intersects|两最小类，固定目标位消去标签
+operations|345-348|PROVED|Scale.complete_total Scale.two_minimal|完整标尺要求任意两项可比，排除同时含两不可比对象的类
+comparisons|5-10|REUSE|@L7 Scale.Ref.cal_bounds|参照端点保序扩张及其极性
+comparisons|12-34|REUSE|@L7 Scale.Ref.interval Scale.Ref.criterion|区间与四种比较条件
+comparisons|36-40|PROVED|Scale.M Scale.Additive Scale.reference_sum Scale.one_calibration|直和可加保序函数只用校准一符号
+comparisons|42-60|REUSE|@P12 Scale.scalar_range|两值域、有限误差、弱齐次情形和确界
+comparisons|61-64|REUSE|Scale.exact_interval Scale.a_tag Scale.b_tag_lower|标尺区间下界与无噪声标签后的下界
+comparisons|64-67|PROVED|Scale.Shift.quantile_ordered Scale.Shift.vector_formula Scale.Shift.strip_volume Scale.Shift.gridLaw Scale.Shift.fiber_volume Scale.Shift.per_label Scale.Shift.actual_map|按像大小非降排列，实数半开区间的 Lebesgue 均匀偏移，取模抽取随机映射，每个标签具有规定分布
+comparisons|68-75|PROVED|Scale.Shift.threshold_iff Scale.Shift.tail_length Scale.Shift.grid_count Scale.Shift.grid_tail Scale.Shift.actual_count Scale.Shift.rotated_bound Scale.integer_tails Scale.tail_bound|尾长和等距格点计数给出原文误差与整除精确值，另有独立有限平衡抽样证明
+comparisons|77-88|REUSE|Scale.additive_tag Scale.weak_bounds Scale.a_mono Scale.r_mono Scale.a_plus Scale.r_plus Scale.blend_M|两端点保序可加及凸组合
+comparisons|90-98|PROVED|Scale.erase_intervals Scale.erase_pay_two Scale.erase_two_reports Scale.erase_pay_self|三元擦除信道的两区间、加性排序及原文单任务分离数值
+comparisons|100-111|PROVED|Scale.ordered_pairs Scale.early_size Scale.pair_rank_lower Scale.pair_counts Scale.pair_tagged|四点均匀排序的先到者实现，任意支撑映射至少三点，标签后两个区间为四至六且与五符号不可比
+comparisons|113-145|REUSE|@T8 Scale.Complete Scale.HasScalar Scale.scalar_exact|完整函数没有预设加性连续性
+comparisons|147-148|PROVED|Scale.bit_iteration Scale.bit_tight Scale.tight_noiseless Scale.noiseless_cal|迭代单比特得到与二次幂标签等价的类成员，已足以推出端点相同
+comparisons|150-155|PROVED|Scale.bsc_strict Scale.bsc_counterexample|任意严格在零和二分之一之间的交叉概率，完整校准标尺给二元对称信道赋二分之一
+comparisons|157-171|PROVED|Scale.listHit Scale.lists_best Scale.first_max Scale.list_endpoints Scale.list_average|可重复编码，后验前缀最优，空、全和单猜边界及混合策略上界
+comparisons|173-185|PROVED|Scale.listChannel Scale.list_singleton Scale.choice_orbit Scale.listSymmetry Scale.inclusion_reward Scale.list_target|精确大小的真标签包含子集均匀律，单元素重标与任意非对称资源的价格重叠
+comparisons|187-198|PROVED|Scale.constant_sim Scale.blind_constant Scale.price_center Scale.center_zero|任意相同行信道的价格中心最大值及零价
+comparisons|200-216|REUSE|@P13 Scale.code_lower Scale.pm_antitone|最小模拟损失与成功率比较
+comparisons|218-236|PROVED|Scale.simErr_lt Scale.reject Scale.reject_price|均匀输出使误差严格小于一，有限接受随机表证明价格界
+comparisons|238-253|REUSE|Scale.greedy_step Scale.greedy Scale.code_geometric Scale.code_upper|正式证明通过决策见证及确定性贪心递推直接得到码下界，原文的随机标记解码为另一证明步骤
+comparisons|254-264|PROVED|Scale.binomialMass Scale.binomial_total Scale.reciprocal_binomial Scale.marked_mono Scale.average_marked Scale.geom_middle Scale.geom_price Scale.mark_ends Scale.mark_log_concave|二项分布倒数期望几何和，随标记概率单调，成功率下界与配对幂不等式，最后表达式两端值及其对数凹性
+comparisons|266-283|PROVED|Scale.law_tail Scale.law_total Scale.survival_zero Scale.mass_nonneg Scale.survival_vanish Scale.pm_count Scale.visible_prob|消息成功函数给自然数概率分布，逐尾单调、趋零，且对可见随机分支线性
+comparisons|285-309|REUSE|@L8 Scale.window Scale.window_values Scale.outside|联合事件与任务值窗口，保留开闭边界
+comparisons|313-329|PROVED|Scale.G Scale.Z Scale.Z_bound Scale.Z_iff Scale.threshold_eq|排名统计量、实际秩范围及列表前缀等式
+comparisons|331-355|REUSE|@L9 Scale.rank_four Scale.rank_two|有限四式与两种速率的两个阈值
+comparisons|356-376|REUSE|Scale.replicate Scale.lists_power Scale.lists_single Scale.lists_sim|复制编码和更强幂下界、列表覆盖计数
+comparisons|377-394|PROVED|Scale.rank_four Scale.rank_law_sandwich Scale.round_bits Scale.law_tail Scale.law_lower Scale.law_upper Scale.law_rates|L 除以 n 的严格概率尾给出扩展实数上下确界，空上尾集合的下确界为正无穷
+comparisons|397-405|PROVED|Scale.cover_bound Scale.cover_exact Scale.erasing_lists Scale.threshold_erasing|整块擦除的最优列表概率，构造把可成功标签嵌入输入与列表位置
+comparisons|407-415|PROVED|Scale.half_success Scale.half_finite Scale.half_rates Scale.half_threshold|半概率块擦除的成功上界、模拟下界、精确预算、两个速率及所有正阈值的极限
+app_spectrum|5-23|PROVED|Scale.below Scale.above Scale.lowSpec Scale.highSpec Scale.likelihood Scale.rankRatio Scale.bestTest|严格概率尾谱端点，先验与后验秩和似然比测试，零概率点由权重去除
+app_spectrum|25-41|REUSE|@P15 Scale.likelihood_lower Scale.likelihood_upper|似然比单码比较，经验分布实现上界
+app_spectrum|43-60|REUSE|@P15 Scale.prefix_linear Scale.rank_lower_test Scale.rank_upper_test Scale.low_count|按前缀逐层分解先验，后验第一猜和不同码字数给上界
+app_spectrum|63-74|REUSE|@C11 Scale.information_spectra|任意先验序列取上确界得到两个方向、两种统计量的谱公式
+app_spectrum|76-91|PROVED|Scale.nonpositive_test Scale.test_thresholds Scale.Btest_upper Scale.Btest_lower Scale.Btest_tx Scale.Btest_sim Scale.Btest_to_tx Scale.Btest_to_sim Scale.approx_prior|逐阈值选择趋近最优先验，左右测试不等式及任意速率间隙下的比较
+app_spectrum|93-102|PROVED|Scale.cubic_bound Scale.cubic_summable Scale.cubic_errors Scale.harmonic_errors Scale.same_prior_ae Scale.same_prior|任意先验支撑大小与任意并列秩次，绝对对数差尾界、两种可和性、任意耦合几乎处处极限及优化前两个谱端点逐个相同
+capacity|495-511|PROVED|Scale.scalar_supplement|类内任意完备可加标尺使充分性化为减法并消去共同背景
+capacity|513-520|PROVED|Scale.capacity_product Scale.iid_product Scale.memoryless_supplement Scale.First.product Scale.iid_ref|无记忆补充物的一阶乘积替换与参照相加
+capacity|521-528|PROVED|Scale.add_floor_bits Scale.least_supplements Scale.repeat_supplement Scale.two_minimal|取整差至多一位，最小附加速率取正部，固定重复无噪声符号数先指数上取整再取对数
+introduction|99-99|PROVED|Scale.ordered_pairs Scale.pair_counts|四点排序模拟与计数
+introduction|107-107|PROVED|Scale.success_rates Scale.ceilWords Scale.ceil_rate Scale.first_max|对二的速率次幂本身上取整，成功趋一和趋零的扩展实数阈值
+conclusion|91-95|PROVED|Block.interval_domain Block.domain_measure|T9 定义域上的每个校准保序函数对在类中的这些序列取一
+capacity|324-325|PROVED|Scale.log_linear_bound Scale.moving_uniform Scale.moving_bigO|任意 t<n 和任意有限信道上一致的 O_K((log n)/n) 误差及沿允许阶序列的大 O

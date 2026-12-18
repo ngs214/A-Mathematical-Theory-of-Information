@@ -147,3 +147,24 @@ footer a{flex-shrink:0}.toast:not(:empty){position:fixed;bottom:26px;background:
  figcaption .small{display:none}.section-title h2{font-size:27px}
 }
 @media print{nav,.textbtn,.bib button,.figctrl,.reset,.toast,footer a{display:none}.hero,.inside,.citation{display:block}.hero figure{width:350px}details,.lab{break-inside:avoid}.chapter{margin-bottom:20px}body{background:white}}
+
+nav a[href^="proofs"]{color:var(--accent)}
+#theorems li{display:flex;align-items:stretch;gap:14px}
+#theorems li>a:first-child{flex:1;min-width:0}
+#theorems .lean-ref{display:flex;align-items:center;gap:4px;color:var(--accent);font:500 13px var(--sans);letter-spacing:0;padding:8px 0}
+#theorems .lean-ref .ic{color:currentColor;width:15px;height:15px}
+.lean-ref:hover,.lean-question:hover{text-decoration:underline;text-underline-offset:4px}
+.lean-strip{display:grid;align-items:center;grid-template-columns:1fr 1fr;gap:6%}
+.lean-strip p{font:400 22px/1.5 var(--serif);text-wrap:pretty}
+:lang(zh) .lean-strip p{font-size:19px;line-height:1.8}
+.lean-strip .actions{flex-wrap:wrap;gap:12px 24px}
+.lean-strip .actions a{white-space:nowrap}
+@media(max-width:960px){.lean-strip{grid-template-columns:1fr;gap:20px}}
+@media(max-width:650px){.nav .brand span{display:none}}
+@media(max-width:570px){
+ #theorems li{gap:10px}#theorems .lean-ref{font-size:12px}
+ #theorems li>a:first-child{grid-template-columns:22px 1fr auto;gap:8px}
+ #theorems li>a:first-child svg{display:none}
+ .prooflinks{column-gap:16px}.lean-strip p{font-size:20px}
+}
+@media(max-width:385px){.nav nav{gap:10px}.nav nav a{font-size:11.5px}}

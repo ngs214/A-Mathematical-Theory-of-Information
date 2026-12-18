@@ -1,0 +1,66 @@
+introduction|36|PROVED|drawLaw common_seed|任意概率空间上的共同选择经可测分区压缩，逐项零误差给出所有情形都成功的固定种子。
+introduction|92|PROVED|Scale.enum_E Scale.valid_E Scale.ternary_delivery Scale.avg_correct|一位协议的每个正概率确定性规则都须擦除，均匀输入至多三分之一正确交付。
+substitution|1-17|PROVED|Mark.three_list Mark.posterior_three @P1|均匀六个二元组在任意列表长度的确切数值。
+substitution|65-74|PROVED|Mark.pair_unit Mark.normalized|明确写出两分母，四个归一化分数逐一求值。
+substitution|102-111|PROVED|Interchange.minimal Interchange.exact_class Interchange.specializes|推广至任意类型的答复分布，可取连续律，独立验证有限版本与之同义。
+substitution|165-180|PROVED|drawLaw draw_sim sim_mix|对任意概率空间上选择编码译码对的可测随机变量，按纤维取质量得有限混合系数。
+conclusion|39-42|PROVED|Block.missed_counts|零、一、二个首坐标分别遗漏六、三、一对。
+measurement|1|BACKGROUND||章标题。
+measurement|68|BACKGROUND||版式指令。
+measurement|89-93|REUSE|@P2 @D3|独立任务由乘积列表表示。均值情形的精确增量。
+measurement|95|BACKGROUND||小节标题。
+measurement|175|BACKGROUND||小节标题。
+measurement|211|BACKGROUND||版式指令。
+measurement|419-422|REUSE|@T2 @P3 @D3|独立任务及两类倍增。
+measurement|627|BACKGROUND||小节标题。
+measurement|788|BACKGROUND||小节标题。
+measurement|833-837|BACKGROUND||版式与小节标题。
+measurement|989-992|BACKGROUND||下节引导问题和版式。
+measurement|775-781|PROVED|Rank.Bsc.channel Rank.Bsc.priors Rank.Bsc.per_letter Rank.conditional_saving Rank.Bsc.harmonic_mean Rank.Bsc.fourth Rank.Bsc.constant_mean Rank.Bsc.eventual_gap @T3 @T4|均匀二元输入与二元对称信道。对匹配和失配分别算密度，均值余项显式不超过 40η⁴/ln 2（η≤1/4）。任意并列排序的常量辅助平均保存 η，当 0<η≤1/16 时严格超过最终的调和序列。
+measurement|783-786|REUSE|@C9 Rank.mean_saving_limit Agg.KL_area|后验插入曲线、对数横轴面积和实际平均节约极限。
+composition|1|BACKGROUND||章标题。
+composition|43|BACKGROUND||结束证明环境。
+composition|230|BACKGROUND||小节标题。
+composition|306|BACKGROUND||小节标题。
+composition|316-317|REUSE|@P10 @E1|背景依赖性由交互项和三角形的两题值核对。
+observations|1|BACKGROUND||章标题。
+observations|31|BACKGROUND||小节标题。
+observations|102-103|REUSE|@P6 @C4|引出逐列重叠幂和与列等价。
+observations|165|BACKGROUND||小节标题。
+observations|212|REUSE|@P7|按方向数给出有限网格。
+observations|243|BACKGROUND||小节标题。
+observations|320|BACKGROUND||小节标题。
+observations|359|REUSE|@T7|支撑与独立分解。
+observations|415-423|PROVED|Rank.forest_iff Rank.forest_inter Rank.stars_acyclic Tables.Acyclic.extend Tables.Acyclic.complete Rank.stars_join Rank.incidence_join Rank.forest_compatible|从二部图无简单环出发，任意合法中心给出的星的并无环。连接分量得到连接树。交集至多单点，与直接构造公共实验的第二个证明相互独立。
+observations|539-542|REUSE|@T7 @P9 @E2|同状态比较和信道乘积中输入权限不同。
+operations|1|BACKGROUND||章标题。
+operations|3|BACKGROUND||小节标题。
+operations|70|BACKGROUND||版式指令。
+operations|97|BACKGROUND||小节标题。
+operations|191|BACKGROUND||小节标题。
+operations|237|BACKGROUND||版式指令。
+operations|297|BACKGROUND||小节标题。
+comparisons|1|BACKGROUND||章标题。
+comparisons|3|BACKGROUND||小节标题。
+comparisons|311|BACKGROUND||小节标题。
+comparisons|395|BACKGROUND||证明环境结束。
+capacity|150-152|REUSE|Scale.Score.prior Scale.Score.score_transfer|两下标均未知，发方能见两个下标。权函数的端点假设也用于望远镜求和。
+capacity|186|REUSE|Scale.Score.two_moments Scale.Score.uniform_thresholds|幂函数分数和独立阈值。
+capacity|303-305|PROVED|Scale.offset_id Scale.moving_order|偏移与阶数之差。
+capacity|314|BACKGROUND||证明环境开始。
+capacity|351|BACKGROUND||证明环境开始。
+capacity|454|BACKGROUND||版式指令。
+app_measurement|1|BACKGROUND||附录标题。
+app_measurement|55|BACKGROUND||分页。
+app_measurement|133|BACKGROUND||分页。
+app_observations|1-2|BACKGROUND||章标题、小节标题。
+app_observations|3-10|PROVED|Tables.exact_obstruction Tables.induced_path Tables.restore Tables.Polygon Tables.simplex|无连接树必有指定子集。第一类诱导图有限非空、连通、每个顶点恰有两个不同邻点，每个支撑在其中至多含一条边。第二类为所有删一点的面。
+app_observations|8-10|PROVED|Tables.RegularFaces Tables.polygon_regular Tables.simplex_regular Tables.regular_of_no_join|两类都生成真实的不同最大交集，逐个核验出现、极大、面大小、逐点度数和连通。以集合去重并计数，不把相同支撑的多个问题当成多个面。
+app_spectrum|1|BACKGROUND||章标题。
+app_spectrum|3|BACKGROUND||小节标题。
+app_spectrum|62|BACKGROUND||版式指令。
+app_spectrum|75|BACKGROUND||证明环境开始。
+app_spectrum|103|BACKGROUND||证明环境结束。
+
+observations|95-98|REUSE|@P6|本文的条件只取一个固定内部概率，并由该条件推出所有混合仿射与后处理单调，文献的假设比较另列为背景。
+app_measurement|50-53|REUSE|@L3|应用到乘积、扣除辅助所达到的等号，所述结果为 L3 的增量界。L3 已从有限排序独立推出，无须调用所引论文。

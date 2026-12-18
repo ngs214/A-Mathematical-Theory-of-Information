@@ -1,0 +1,106 @@
+observations|3-6|PROVED|Rank.triangle_no_factor Rank.triangle_supplements|有目标无独立因子，同一乘积的两个因子也可不等价。
+observations|8-21|PROVED|Rank.triangle_repeat Rank.triangle_local Rank.triangle_supplements|三角形按缺失顶点标记一对，二次观察同对的条件概率为一半。两个给定第一标签的仿真在重复时擦除，否则以模三负和识别状态。所有决策增益相同。
+observations|23-29|PROVED|Rank.private_source Rank.preserves_positive Rank.triangle_incomparable @T7|私人输出不能来自两状态正列，正列在处理后仍存，因此两个补充实验不可比较。
+observations|33-47|PROVED|Rank.conditionals Rank.jointBy Rank.retaining_iff Rank.refine_post|以任意有限联合实验及其首坐标边缘构造条件核，零分支不影响联合输出。保留首标签当且仅当局部后处理成立。
+observations|48-51|PROVED|Rank.flip_coin|公平硬币决定是否揭示，交换正面反面得到等价终端实验。
+observations|53-65|REUSE|Obs.mix Obs.U Obs.dilute Rank.sameProduct Obs.sig_U|可见混合、擦除、稀释、独立观察的定义。
+observations|67-88|REUSE|@P6 Obs.criterion|固定内部 q 的等值替换，右侧一阶局部条件充分。
+observations|90-100|BACKGROUND|Obs.single_dilution|文献定位，其中文中推出的混合仿射性和单向单调性由 P6 的联合结论覆盖。
+observations|105-111|PROVED|Rank.two_costs Rank.binary_overlap Rank.binary_swap Agg.Z_exchange Rank.binary_limit|二状态内部权重下取两行共同正域得到双代价分数。交换两行与交换代价均将 p 换成 1-p。零权边界保留支撑门限。
+observations|113-118|PROVED|Obs.grouped_product Rank.one_state_gate Obs.Param.erase|同列分量的实指数相加，单一状态门限得恒一，故不满足半擦除校准。
+observations|120-140|REUSE|@C4 Obs.at_zero Obs.Stable.group|零权状态逐一探测与相同行的合并。
+observations|142-149|PROVED|Obs.on_support Obs.positive_limit Rank.binary_zero Rank.binary_all_gate Rank.binary_limit|全支撑门限对应正权趋近的极限，二状态的两个取值分别为一和共同支撑上的第二行质量。
+observations|151-163|PROVED|Triangle.triangle_limits Triangle.triangle_gates Rank.triangle_repeat Triangle.pair_overlap|三角形的零权值、两条趋近路径的极限、全门限与全揭示实验的重叠恒零。
+observations|167-181|PROVED|Rank.part_pos Rank.part_refine Rank.hell_refine|单支输出的重叠因子分解，正值支撑刻画以及零权分支无贡献。
+observations|183-191|PROVED|Rank.cond_formula Rank.hell_bounds Rank.hell_dom Rank.condOverlap|条件重叠是按首支重叠比例的加权和。一般后处理增大重叠，零分母延拓为一。
+observations|193-202|PROVED|Rank.overlap_chain Rank.negBits_mul|三次观察的乘法链与取负对数加法链，含负对数零为正无穷的全部边界情形。
+observations|204-210|REUSE|Rank.hell_complete Rank.direction_iff Rank.experiment_recovery Rank.merged_iso Rank.merged_reduced|全重叠决定等价类，方向与正质量后验一一对应，合并后保留等价类。
+observations|214-241|REUSE|@P7 Rank.hell_grid Rank.grid_recovery|网格矩与射线分离的证明步骤，以直接齐次插值代替投影。
+observations|245-261|PROVED|Rank.reference_joint Rank.conditionals Rank.ray_eq Rank.ray_pos Rank.retained|加星号行对初始先验混合，在正分支通过除法求条件。参考射线在 s<1 时为正。
+observations|263-296|REUSE|@P8 Rank.reference_pos Rank.ray_zero Rank.smooth_slope Rank.state_slope|参考行覆盖每一正先验行的支撑，初始斜率等于逐状态条件信息。
+observations|297-307|PROVED|Rank.L_chain Rank.conditional_chain|每个 0≤s<1 的逐状态加法及导数平均。
+observations|309-318|PROVED|Rank.path_density Rank.atState_density Rank.state_bound Rank.state_limit|从含零先验及实验的联合支撑构造真实秩，秩次仍按原先验，事后条件均值满足逐状态两段误差和梯度极限。
+observations|322-332|REUSE|Rank.factors Rank.cls_eq|任意后处理的独立乘积商按互模拟等价类解释。
+observations|334-340|PROVED|Rank.hell_product Rank.cond_product Rank.hell_support|同状态独立乘积重叠乘法，约去正因子及其适用支撑的精确刻画。
+observations|342-355|REUSE|@L5 Rank.constant_supply|局部双向模拟，单点支撑上恒可模拟。
+observations|357-358|PROVED|Rank.augments_nothing|补充实验不增益当且仅当它在每个存活分支上行相同。
+observations|361-382|REUSE|Rank.merged Rank.disclose Rank.cancels_iff Rank.forest_iff|合并后的关联图、正列、披露和无圈约定。历史定位不作数学前提。
+observations|384-423|REUSE|@T7 Rank.refine_of_dom Rank.forest_compatible|保留模拟标签的逆向实验。森林分支拼合用状态映射直接构造，省去证明中的选星步骤。
+observations|425-448|REUSE|Rank.rho_one Rank.reveal_pair Rank.common_support Rank.no_repeated Rank.factors_forest|揭示单分支所致重叠下降和重复支撑计数矛盾，推出森林。
+observations|450-463|REUSE|Rank.signed_total Rank.parity_local Rank.uniqueness|奇偶列的翻转归一化和局部仿真，唯一性等价消去性。
+observations|465-491|REUSE|Rank.forest_spine Rank.disclose_mul Rank.J_inverse Rank.spine_product_diff Rank.split_failure Rank.strict_comparison|其他列支撑至多单点，披露乘积逆元、消去及严格性。
+observations|493-497|BACKGROUND||文献背景。
+observations|499-520|REUSE|@C5 Rank.join_mono Rank.division_law|实验类乘积保序反映序并满射至上集，商的链式法则。
+observations|522-528|PROVED|Rank.private_source Rank.quotient_explicit|任意从 D 模拟披露的核只能由私人输出供应状态标签，去掉该质量并按 a_i 归一化即得商。
+observations|530-537|PROVED|Rank.hell_dom Rank.overlap_insufficient Rank.noisy_not_J Rank.overlap_counterexample|每个非平凡有限状态集都有全重叠逐点有序但互不可模拟的一对实验。
+app_observations|3-10|REUSE|Tables.obstruction Tables.alternate_of_conformal Tables.simplex|无连接树时按共形性分出两类模约束障碍，作为 T6 反向证明的中间构造。
+app_observations|12-35|REUSE|Tables.faceObstruction Tables.cycleObstruction Tables.counter_overlap|模约束按坐标均匀和局部重排建模，导出邻接重叠相容。
+app_observations|37-53|REUSE|Tables.proportional Tables.counter_fails|相容时正列比例关系及取整模冲突。
+app_observations|55-63|PROVED|Rank.common_multiple Rank.uniform_split Rank.split_counts Rank.uniform_levels Tables.counter_perm Tables.counter_distinct Tables.rational_base Tables.near_uniform Tables.no_tree|统一有限字母表、同一正有理向量的各行置换、行互异及任意接近均匀。
+app_observations|65-88|PROVED|Obs.criterion|一阶局部等值、固定稀释替换、全可见混合仿射、唯一门限表示四者等价。
+app_observations|90-107|REUSE|Obs.Score.erasure_mul Obs.Score.erase Obs.sig_erasure Obs.sig_prod|擦除乘性和标定，列族补全及乘积。
+app_observations|109-143|REUSE|Obs.Local.expansion Obs.Local.unit_increment Obs.Local.exchange_delta Obs.Local.increment|一阶展开、常列增量与列交换，作为 P6 证明步骤。
+app_observations|145-156|REUSE|Obs.Score.weights Obs.Score.two Obs.Local.representation|逐坐标乘性权重、支撑门限及唯一表示。
+app_observations|158-163|PROVED|Obs.Param.score Obs.Param.merge Obs.Param.monotone Obs.Param.affine|每一对准入参数确实定义有效分数，合列不减和一般后处理单调。
+app_observations|165-183|REUSE|@C10 Obs.probe_zero Obs.probe_half Obs.boundary_test|每状态两个探测值及零权门限测试。
+app_observations|185-188|PROVED|Obs.transitive_score|传递置换群不变强制均匀权重和全状态门限，得到列几何平均之和。
+app_observations|190-223|REUSE|Rank.exchange_data Rank.Exchange.pair_mul Rank.Exchange.product_compare|选择不平行补列，利用列乘积配对和所有决策分数比较实现产品的单向模拟。
+app_observations|224-241|REUSE|Rank.Exchange.separates Rank.Exchange.small_split Rank.abs_bonus Rank.Exchange.exchangeExp Rank.Exchange.isolated_gap Rank.strict_comparison|有限投影分离，选择统一小扰动，缩放补列后绝对值分数的严格正差及不可比较性。
+introduction|61-61|PROVED|Rank.Four.four_reverse Rank.Four.mark_posterior Rank.Four.mark_values Rank.fair_doubling|给定报告点，独立抽取标记的条件概率为该点一半，其余各六分之一。给定整对时标记为公平二元。最优首猜均一半，平均秩 2 与 3/2，加硬币后 7/2 与 5/2。
+measurement|3-15|PROVED|Rank.Four.enumerate Rank.Four.four_reverse Rank.Four.pair_marginal Rank.Four.disclosure_chance|以匹配方向和固定位无重列举六对，反向均匀抽样，两规则在各状态揭示概率均三分之一。
+measurement|17-35|PROVED|Rank.Four.table_four Rank.Four.gain_live|表中六项均从后验概率比取底二对数后平均，信息量顺序为点、颜色、索引。
+measurement|37-57|PROVED|Rank.coinOrdering Rank.coin_rank Rank.fair_doubling Rank.fair_ratio Rank.fair_known Rank.fair_limit|独立公平位把每个候选项复制为连续两个等权项。均值倍率、确定任务特例及均匀长列表极限。
+measurement|59-67|PROVED|Rank.exchange_deadline Rank.unchanged_deadline Rank.list_optimal Rank.rank_min Rank.log_min Rank.moment_min|将较大权重与其之前的较小权重交换，所有中间期限成功率严格增加，其余不变。最优排序最小化任何非减成本，包括有符号矩。
+measurement|69-85|REUSE|@D3 Rank.condCost Rank.increment Rank.U|秩的条件成本、有限辅助增量及上确界。
+measurement|86-87|PROVED|Rank.cost_continuous Rank.cond_cost_continuous Rank.cost_doubling|逐项求导证明条件及无条件秩成本在零处连续。平均秩翻倍恰增加一比特。
+measurement|424-432|REUSE|Rank.V Rank.psum Rank.best Rank.arimoto|后验有效支撑及在观察上先平均再取对数的约定。
+measurement|434-451|PROVED|Rank.schedule_floor Rank.schedule_mean Rank.moment_min Rank.signed_pow_mono|完整的逐行取整上界、行内秩下界和任意正份额调度对最优有符号矩的界。
+measurement|451-466|PROVED|Rank.Allocation.factor Rank.Allocation.block_scale Rank.Allocation.substitute Rank.Allocation.order Rank.Allocation.unit_scale Rank.Allocation.equal_factor Rank.Allocation.equal_share|正份额的上下极值、正权块与单项的等价替换、顺序和单位尺度，两个等权项的最优份额与因子。
+measurement|468-477|PROVED|Rank.Allocation.recover Rank.Allocation.guess_shares Rank.Allocation.optimum Rank.Allocation.minimum Rank.Allocation.maximum Rank.Allocation.absent|任意非负非零向量，负阶要求全正。扩展实数等式包含缺失份额，二成本严格符号给出唯一最优。
+measurement|478-484|PROVED|Rank.Allocation.constant_one Rank.Allocation.log_loss Rank.Allocation.absent Rank.schedule_log|一阶总和恒定，底二对数损失等于总质量乘 KL，缺失正质量时无穷大。按真实份额调度的平均对数秩上界。
+measurement|485-487|PROVED|Rank.Allocation.low_factor|ρ≤−1 时由正份额沿混合线趋于集中最大项，得到上确界。
+measurement|489-490|BACKGROUND||猜测与编码界的文献对照。
+measurement|492-499|REUSE|Rank.arimoto Rank.minEntropy|阿里本条件熵与无穷阶定义。
+measurement|500-508|PROVED|Rank.arimoto_derivative Rank.arimoto_continuous Rank.arimoto Rank.condCost|条件阿里本量的对数导数和零阶连续延拓。先验均值置于对数内。
+measurement|510-513|REUSE|Rank.share_scale Rank.scale_priority Rank.power_priority_iff|幂偏置的优先级与概率排序一致。
+measurement|515-534|REUSE|@L3|有限无辅助及谐波辅助界和等号。
+measurement|536-592|REUSE|@T3 Rank.sPower_h_ratio Rank.low_order_squeeze Rank.rank_rectangle Rank.min_increment|全部实数阶、统一短缺、低阶比值及区间下端。
+measurement|593-595|PROVED|Scale.rank_min_witness Scale.min_increment_strict|非平凡后验与辅助不恒定时，两个秩二候选不能同时排第二，乘积下界严格。
+measurement|596-600|REUSE|Rank.opt_cont Rank.attainable Rank.increments_range|有限字母表与点质量插值可取得每个内点，并包含并列或零概率端点。
+measurement|602-605|REUSE|Rank.all_order_sup|零阶、常背景特例为 Shannon 熵，Li 的结论是文献对照。
+measurement|607-609|PROVED|Scale.Copies.B_prod Scale.Copies.Binf_prod Scale.Copies.topCost_prod|独立直积下有效支撑及每个阶数最优值的乘法和加法。
+measurement|610-615|PROVED|Scale.Copies.copies Scale.Copies.topCost_copies Scale.Copies.copy_bound|独立同分布复制后的总秩成本和极值之差界。
+measurement|616-620|PROVED|Scale.Copies.vanishing_harmonic Scale.Copies.copy_error Scale.Copies.copy_limit Scale.Copies.logMoment_limit|调和误差逐字母趋零，归一化秩成本和矩的极限。
+measurement|622-625|PROVED|Scale.Copies.offset_bound|任意辅助时的统一上下界。
+measurement|629-639|PROVED|Rank.trial_order Rank.trial_count Rank.rank_example|N=100、j=10 按另一行在并列时优先，实际排序秩分别 100、50，节省一比特。
+measurement|641-686|REUSE|@T4 Rank.defect_moment Rank.err_eq Rank.abs_excess Rank.power_excess|缺陷矩、误差差式及所有固定有限阶的矩控制。
+measurement|688-731|REUSE|@C2 Rank.chain_Lr Rank.chain_prob Rank.chain_entropy Rank.chain_finite|同一辅助下逐个加入未知量的链式法则，含任意固定有限阶收敛。
+measurement|733-739|PROVED|Rank.path_posterior Rank.path_density|贝叶斯后验比与条件似然比在真实支撑的逐点恒等。
+measurement|741-749|PROVED|Rank.density_mean Rank.H_self Rank.mean_saving_limit Rank.channel_projection|条件信息密度平均等于条件熵差与调和辅助平均节省的极限，完全揭示时后项为零。
+measurement|751-761|PROVED|Rank.mean_saving_bound Rank.mean_saving_limit Rank.conditional_saving|固定正概率事件上仍有绝对误差收敛。两个缺陷均值同在单侧有界区间内，只需一次误差界。
+measurement|763-769|PROVED|Rank.rank_integral Rank.place_le Rank.decompose|前后秩在同一联合样本上按列表成功率差逐项求和，n=0 对应 k=1，直至 k=Nd−1。
+measurement|770-773|PROVED|Rank.processed Rank.list_optimal Rank.simulation_count Rank.sample_expectation Rank.list_DPI Rank.weighted_DPI Rank.saving_DPI Rank.information_DPI|给定第一观察后与真状态独立的有限生成核，逐列重现第二列表。剔除不可能项仍满足预算，每个加权项均值非正，并由调和节省极限推出信息量不增。
+measurement|790-800|PROVED|Rank.Four.point_law Rank.Four.before_list Rank.Four.final_list Rank.Four.list_law|每状态信息密度仅取 0、1，概率 2/3、1/3。排好序的前后后验向量联合律相同，故向量的任意函数平均相同。
+measurement|801-808|PROVED|Rank.Four.price_branch Rank.Four.price_mean|对所有非负价格均为 2/3 min(1,s)+1/3 min(1,s/2)。
+measurement|810-816|PROVED|Rank.Four.pair_position_law Rank.Four.paired_distribution Rank.Four.harmonic_positions|已知对及是否揭示后位置仍均匀。任意辅助和共同排序的两秩联合律相同，谐波情形秩为 2(j-1)+L 及 j 或原秩。
+measurement|818-822|PROVED|Rank.Four.cmi_formula Rank.Four.table_four Rank.Four.gain_live|坐标在一对上不同时揭示恰节省一比特。六对的加权和复得表值。
+measurement|823-831|PROVED|Rank.Four.successes Rank.Four.missing_rate Rank.Four.simulation_error Rank.Four.error_exact|以均匀颜色任务和限制单色的点识别任务分别给出 2/3、7/9、1、8/9。保留对的模拟逐状态缺揭示 2/9，两个方向的最优总变差误差都是 1/9。
+measurement|839-852|REUSE|Rank.Four.list_law Rank.Four.table_four Rank.binary_finite_opt Rank.binary_inf_opt|二元独立标签及各自的最优增量。
+measurement|853-861|REUSE|Rank.mean_saving_limit Rank.density_mean Rank.channel_projection Rank.binary_inf_opt|二元标记的条件互信息由同一个辅助的平均节省得到，无穷阶取单猜成功概率之比的对数。
+measurement|863-876|PROVED|Rank.bounded_payoffs Rank.actValue Rank.act_deriv|有限支付统一缩放平移至单位区间而保持决策顺序，确定支付的右导数为后验投影分布函数。
+measurement|877-887|PROVED|Rank.separate_all Rank.slope_jump Rank.abs_injective Rank.moments_injective|单向量分离所有支撑，任意实权的绝对值投影在每个原子处斜率跳跃两倍权重，绝对值投影函数或前 n 个矩各自确定全部权重。
+measurement|889-896|PROVED|Rank.opposite_value Rank.twice_max Rank.decline_projection Rank.act_recover|正反动作交互无影响，确定支付与后验绝对偏差恒等，所有确定支付测试值相等当且仅当后验律相同。
+measurement|898-910|REUSE|@C3 Rank.direction_iff Rank.compactChannel Rank.compact_iso|正比例列恰对应同一后验，合并列和可逆拆分公式。
+measurement|912-918|PROVED|Rank.small_quotient Rank.moments_injective|对任意 c 同时取充分小的所有正 ε，标记均有效且成功率为 1/2 加上 ε 乘以各输出列加权和的绝对值之和。
+measurement|920-946|REUSE|@T5 Rank.mark_joint Rank.bern_V Rank.bern_H|二元标签后验为投影，各有限阶代入相应函数。
+measurement|948-963|REUSE|Rank.binaryH_smooth Rank.binaryH_nonpoly Rank.powerProfile_ode Rank.power_nonpoly Rank.ridge_zero|T5 的非多项式性质采用微分恒等式和局部消元证明，无需解析延拓到立方体。
+measurement|964-979|REUSE|Rank.small_mark Rank.success_mark Rank.binary_inf Rank.binary_open|无穷阶相反支付的投影值、立方体微扰以及任意开集的有限阶恢复。
+measurement|981-984|PROVED|Rank.upper_open Rank.upper_finite Rank.same_guess|正有限阶可限制所有标签概率大于一半，无穷阶这时首猜恒定。
+measurement|986-987|PROVED|Rank.branchPrior Rank.retain_tests Rank.branch_binary Rank.branch_binary_inf|保留 Y 的双向模拟逐正概率分支按条件先验、限制到实际支撑，再用任意一个有限正阶或无穷阶的二元测试判定。
+# M127 补证复核。保留 P7 原有齐次插值证明。下列独立构造在任意满支撑先验下用后验标记方向，先验仅用于索引。最后一条取均匀先验，通过实验本身的合并列陈述结论。
+observations|227-229|PROVED|Rank.Rays.merge_sum Rank.Rays.col_live Rank.Rays.u Rank.Rays.l1_abs Rank.Rays.l1_pos Rank.Rays.theta_simplex Rank.Rays.theta_injective|逐项求和合并同射线的非零列，每个合并列的逐坐标 L 次根具有正的一范数，归一化后位于单纯形，不同合并列产生不同点。
+observations|228-229|PROVED|Rank.Rays.weight Rank.Rays.law Rank.Rays.law_finite Rank.Rays.law_singleton Rank.Rays.atom Rank.Rays.support_iff|在各归一化根方向放置一范数的 L 次幂质量，形成有限 Borel 测度。验证单点质量和每个开邻域测度为正所定义的精确支撑。
+observations|230-234|PROVED|Rank.Rays.mono_omit Rank.Rays.hell_roots Rank.Rays.monomial_scale Rank.Rays.integral_eq Rank.Rays.hell_moment|逐项证明 h_{k/L} 等于合并列根单项式之和，且等于对该测度的 Bochner 积分。零次幂因子均可删除，包括零坐标。
+observations|234-235|PROVED|Rank.Rays.pad Rank.Rays.lower_moment Rank.Rays.low_integral|利用单纯形坐标和为一逐次升阶，度数为 L 的全部网格值决定总度不超过 L 的各阶积分，包括常数。
+observations|235-236|PROVED|Rank.Rays.combined_support Rank.Rays.mixed_moment Rank.Rays.projected_moment Rank.Rays.proj_integral|两个支撑并集至多 2m 个点。网格一致推出任意实线性投影在 0 到 L 各阶的积分一致。
+observations|237-241|PROVED|Rank.separate_all Rank.moments_injective Rank.Rays.gamma_equal Rank.Rays.law_equal Rank.Rays.column_formula Rank.Rays.grid_columns Rank.Rays.merged_from_grid|分离投影和有限矩唯一性给出每个点的相同质量及测度相等。单点质量乘方向坐标的 L 次幂为原合并列坐标。在 L 等于 2m 减一时构造两个合并实验输出间的双射，并验证全部矩阵项相等。

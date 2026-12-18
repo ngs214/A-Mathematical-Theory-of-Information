@@ -1,0 +1,117 @@
+introduction|1-5|REUSE|@D1 @L1 @D2|逐题延续的整律相同、能否用同一模拟方案是形式化对象。关于信息一词的诠释无额外数值。
+introduction|6-9|REUSE|@T1 @C1|单位价格下的仿真损失及一次猜测见证。
+introduction|9-13|REUSE|@T3 @T4 @C2|独立辅助极值、通用整数和平均保存量。
+introduction|14-19|REUSE|@T9 @T10|全区间、二题充分和单题不可能。
+introduction|20-27|REUSE|@C8 @T12 Block.interval_domain|无记忆速率、四点信道一阶值和逐题极限。
+introduction|29-36|PROVED|Rank.Colors.informed Rank.Colors.mixed_red Rank.Colors.mixed_blue Rank.Colors.late_failure Rank.Colors.random_failure Rank.Colors.any_randomness|发送前已知所报颜色在对中，可报该颜色的点。只在发送后告知接收者时，任意共同策略总有合法输入与颜色的成功率严格小于一，允许任意概率空间上的可测随机选择。
+introduction|38-38|REUSE|@D1 @L1|等价类和任意充分表示。
+introduction|40-40|PROVED|Mark.toss_law Mark.no_recovery|新公平硬币生成点，任意后处理不可能逐输入必然恢复原对。
+introduction|42-42|PROVED|sim_refl sim_trans Scale.Algebra.cls_le Scale.Algebra.cls_eq|模拟预序和商偏序。
+introduction|44-48|REUSE|@D2 @T1 @C1 continuation|事件解释、逐题价值和后处理。
+introduction|50-50|REUSE|@P1|已知消息的全部列表预算。
+introduction|52-54|PROVED|Mark.mark_eq Mark.values Mark.names Mark.bit_loss|对称奖赏减半，两个不同回答覆盖五对，原始成功为二分之一和十二分之五。
+introduction|56-56|PROVED|Mark.protocol Mark.protocol_sim Mark.counts Mark.protocol_law Mark.mark_sim_error|随机抽两点，恰有一个命中则给它，两者命中或都不中时用公平硬币。每个正确点概率十二分之五。
+introduction|58-59|BACKGROUND||小节标题。
+introduction|63-65|REUSE|@T3 @T2|正一阶增量对数上确界及两个倍增规律。
+introduction|67-69|REUSE|@D3 @T3 @T4 @C2|正序分配、零阶和同一独立整数上的实际名次保存。
+introduction|71-71|REUSE|@T5|二元问题全族恢复实验。具体颜色概率见 measurement 的四点表。
+introduction|73-76|REUSE|@P4 Rank.Colors.informed Rank.Colors.late_failure|共同编码的分数集合判据。
+introduction|78-78|REUSE|@D4 @D5|支撑上公共表征及双向生成。
+introduction|88-88|REUSE|@P9|任意选择和联合使用的值函数由各自值函数决定。
+introduction|90-94|REUSE|@E2 @T8 Scale.ternary_erasure Scale.borrow_E|相同无噪声选项消去、借位后严格改变比较及加性标尺障碍，另见 operations。
+introduction|96-97|BACKGROUND||小节标题。
+introduction|101-101|PROVED|Block.disjoint Block.closing_gap Block.high Block.extra_limit Block.both_rates Block.equivalent Block.interval_domain|任意正块长的传输和原预算仿真下界，多出任意发散位数的上界，速率为一。
+introduction|103-105|REUSE|Scale.strict_gap @T9 @E3|严格间隙中的标尺不可比，有限类上的区间和坍缩。
+introduction|109-109|REUSE|@T10 Scale.Score.unknown Scale.Score.unknown_detector|未知率由两题极限确定，排除均值一。
+introduction|111-111|REUSE|@P14 @T11 @C8 Scale.offset_id Scale.moving_order|偏移到阶数的恒等式与单侧极限。按正文先选覆盖待测速率的 K。
+introduction|113-117|REUSE|@C7 @T12 Block.interval_domain|原预算稳定性、任意极限和所有一阶标尺同值。
+substitution|1-17|PROVED|Mark.announced Mark.both_flat Mark.posterior_three Mark.flat_success @P1|两种指定编码方案每列各余三对等可能，条件前 L 个达 min(1,L/3)，P1 给出所有编码的上界。
+substitution|30-47|REUSE|@P1 budget list_principle|先对固定策略上界，再对种子平均，求和容量与按奇偶分组。
+substitution|49-63|PROVED|joint direct H_attain Mark.mark Mark.pairReward|消息已知与只见对的区别，最佳单猜及其归一化基准。
+substitution|65-74|PROVED|Mark.H_bound Mark.values Mark.both_flat Mark.flat_success Mark.names|直接观察上界、两种任务的四个数值。
+substitution|76-81|PROVED|Mark.record Mark.incomparable Mark.two_records|两点同时给出确定原对，较小或较大点单独保最优猜测且彼此不能确定。
+substitution|83-87|REUSE|@D1 @L1|下游允许的用途决定何时可替换。
+substitution|102-111|REUSE|Obs.minimal Obs.sufficient|任意充分记录在实际像上唯一恢复等价类。
+substitution|122-135|PROVED|@L1 multiple Obs.merged|连续操作可复合，有限多个自变量逐一替换。合并后不存在反向的记录映射。
+substitution|137-148|PROVED|Mark.toss_law Mark.record continuation tv_common|随机输出按律传递，每个输出事件可直接检测。相同律的延续检测差为零。
+substitution|150-159|DEFINED|Sim play Rule|同一随机种子选出编码器和译码器对，抽样不依赖输入。
+substitution|161-163|PROVED|input_dependent|允许种子依赖输入时逐输入目标可直接抽样。
+substitution|165-180|PROVED|sim_mix matrix_properties mixed_convex|有限确定性策略混合的双向实现，逐坐标矩阵集合紧且凸。
+substitution|182-191|PROVED|sim_refl sim_trans Mutual Scale.Algebra.cls_le Scale.Algebra.cls_eq|预序和商偏序。
+substitution|193-211|PROVED|continuation short_max tv_common unrestricted|任意随机事件测试是输出到单位区间的函数，差的最大值即总变差，最优统一仿真可达。
+substitution|213-215|PROVED|input_dependent|颠倒量词的值为零，有每个固定输入的常值模拟协议。
+substitution|217-221|PROVED|Mark.mark_eq Mark.values|指出一个成员与猜中隐藏标记相差二倍。
+substitution|223-234|REUSE|@T1 H_attain|随机决策的值与所有任务统一的损失。
+substitution|236-239|PROVED|numerical_loss|两个绝对差均为百分之一。
+substitution|241-254|PROVED|short_max common_eq|有价短缺、严格正差事件及重叠的恒等式。
+substitution|265-273|REUSE|loss_game tv_common reward_row decision_upper dual_witness|统一加性项最小值、任意单位区间奖励的上界及达到。
+substitution|275-286|PROVED|normalization H_scale scale_N|任意非零非负矩阵除总质量，逐策略以及正规化后最优值等式。
+substitution|288-292|DEFINED|groupOut restricted|同一分组服务所有输入。允许未使用答案。
+substitution|321-343|REUSE|@T1 dot_map upper_by restricted_upper|固定编码和分组以得到上界，每个任务可独立选择。
+substitution|345-378|PROVED|dominate_iff dual_witness minimax guess_witness|剩余逐行质量分配、紧凸分离对偶和非负见证。分离采用等价有限博弈。
+substitution|380-383|REUSE|@T1|去除答案限制与标记猜测的特例。
+substitution|385-398|PROVED|H N direct H_attain dual|策略空间点积、直接观察、固定目标的非负矩阵对偶。
+substitution|399-406|PROVED|dominate_iff reward_row through dual scale_N|逐行支配与所有线性任务的界，违反时对偶见证分离。
+substitution|408-415|PROVED|H_scale Scale.empty_val task_order same_values|非负齐次、空行及比较和相等双向判据。
+substitution|417-422|REUSE|@C1|仅允许输出后处理的模型。
+substitution|432-436|REUSE|@C1|实验比较的极值和零误差结论。
+substitution|438-445|PROVED|compose_price restrict_full|正价格、相同答案限制及去限制后的组合律。
+substitution|447-454|BACKGROUND||既往文献比较，不作为证明依赖。
+substitution|456-459|REUSE|@L2|目标的对称性确定支撑猜测见证。
+substitution|470-477|REUSE|@L2 Symmetry.dot_sym Symmetry.invariant Symmetry.ratio|仅在目标的正支撑上使用比值，群平均仍可实现。
+substitution|479-485|PROVED|Mark.action Mark.values Mark.bit_loss|轨道传递性及归一化的六分之一损失。
+substitution|487-495|PROVED|Mark.collision Mark.grouped|任何两个点同名时对另外两点共享抛硬币，逐输入实现准确分组律。
+substitution|497-509|PROVED|Mark.three_answers Mark.answer_limit|任意实收益的三答案等值及全部正整数预算下的分段损失。
+substitution|511-514|REUSE|Mark.bit_loss Mark.grouped|各自分组均可准确模拟，完整输出仿真损失严格为正。
+introduction|71-71|PROVED|Rank.Four.table_four Rank.Four.point_law Rank.Four.successes Rank.Four.error_exact|同密度分布、颜色成功率三分之二和九分之七、两个方向的实验误差。
+capacity|1-12|PROVED|Scale.SeriesChan Scale.strict_gap|任意随块长变化的有限信道。扩展速率的严格间隙包含有限标尺。
+capacity|27-30|PROVED|Scale.tag_err Scale.First.trans Scale.bits_mul Scale.first_refl|额外标签可消耗，合成的位数和误差满足相应上界。包含自反性。
+capacity|32-35|BACKGROUND||经典判据的文献定位，本文证明不以其为公理。
+capacity|62-75|PROVED|Scale.shift_upper Scale.shift_lower Scale.tag_link_err|有标签传输上下界和仿真预算乘法，保留整除和正整数端点。
+capacity|77-90|REUSE|Scale.rate_references Scale.small_aux Scale.ratio_zero Scale.first_tx Scale.first_sim Scale.first_concentrate|速率标尺的两个方向、变辅助预算的对角选择及概率集中。
+capacity|92-103|PROVED|Scale.reference_pm Scale.ref_order Scale.strict_gap @T9|无噪声等可能消息的精确成功率、标尺序和闭区间。
+capacity|105-111|PROVED|Scale.one_extra Scale.same_rate_extra|同一速率相差一位，成功分别为二分之一和一。
+capacity|113-115|DEFINED|Scale.Prediction.L|无噪声题分数。
+capacity|131-136|REUSE|@C7 Scale.Prediction.band Scale.Prediction.budget_prediction|包络、半宽和最优误差，整数边界单独处理。
+capacity|138-143|REUSE|@T10|识别集中而非识别整个实验，题目预先固定。
+capacity|145-148|PROVED|Scale.Score.X Scale.Score.a Scale.Score.compactify Scale.Score.transform|截断变量是最小值除以一加最小值，双向概率收敛，含零。
+capacity|152-159|PROVED|Scale.Score.weight Scale.Score.weights_sum Scale.Score.pair_total Scale.Score.prior Scale.Score.denom_pos Scale.Score.any_fallback|联合先验归一，最终分母正，有限异常块任取先验。
+capacity|167-183|PROVED|Scale.Score.reveal Scale.hide_level Scale.hidden_lower Scale.Score.z_shift Scale.Score.scaled @L10|已知层级时生存概率求和。独立随机等分截取的碰撞界和确定性最优解码。零分母时未归一化项为零。
+capacity|185-204|PROVED|Scale.Score.pass_iff Scale.Score.uniform_thresholds Scale.Score.level_conditional Scale.Score.posterior Scale.Score.threshold_covariance|勒贝格乘积测度，最大阈值的分布和条件区间概率，正质量原子的后验，二元后验欧氏平方差的二分之一等于协方差。
+capacity|218-228|PROVED|Scale.Score.two_moments Scale.Score.moments Scale.Score.end_limit Scale.Score.eps_limit Scale.Score.shift_exp Scale.Score.mean_iff|一二阶矩有限误差、原文向上取整的三倍对数、两极限。
+capacity|229-240|PROVED|Scale.Score.score_window Scale.Score.tail_mse Scale.Score.mse_eq|任意正整数平移。左边界为零时省去一侧距离，使用两个实际替代损失的和。
+capacity|241-251|REUSE|Scale.Score.one_insufficient Scale.Score.odd_force Scale.Score.outer_lower Scale.Score.outer_limit Scale.visible_value|按奇偶块构造，外侧混合权重可变，匹配每个块长的原始值，所有有限可逆率均被排除。
+capacity|252-258|PROVED|Scale.Score.first_zero Scale.Score.unknown_detector @C7|零率单题已足够，未知率与原预算预测是两件事。
+capacity|259-260|PROVED|Scale.no_single_encoder Scale.tail_positive Scale.G_bound Scale.law_tail Scale.pm_best|任何固定有限消息集的实际节约不超过消息数的对数。跨消息数最优值定义的分布在任意整数阈值以上都有正概率，因此两律不同。
+capacity|261-282|PROVED|Scale.objective Scale.Gamma_max Scale.negative_min Scale.Psi Scale.Ip Scale.tend_Ip Scale.induced_eq Scale.Chat|按每个偏移单独极大化，负偏移使期望取最小，Sibson 一阶延拓和标签计数。
+capacity|284-291|PROVED|Scale.posterior_power Scale.posterior_term Scale.bayesInput Scale.pairSum|对任意输入律应用贝叶斯公式。零质量输出显式排除，先取根再按输出平均。
+capacity|293-301|PROVED|Rank.code_B Rank.code_col_norm Scale.induced_sum Scale.offset_id|均匀标签后验矩、重复输入分组，偏移与阶数的两个恒等式。
+capacity|315-326|REUSE|Rank.objective_identity Rank.code_I_zero Rank.code_I Rank.moving_fixed Rank.harm_words_le Rank.moving_error|固定编码器上的成本和信息等式及对所有允许偏移共同的误差上界，调和和至多为 (K+2)n。
+capacity|327-331|REUSE|Scale.moving_order|附近阶数条件的文献比较不参与推理。本文的固定偏移对应的阶数趋于一。
+capacity|352-364|PROVED|Scale.cut_positive Scale.cut_negative Scale.positive_cut Scale.negative_cut|正负偏移的两侧分割界。负侧用达到阈值的映射给出上界。
+capacity|365-368|PROVED|Scale.positive_subsequence Scale.negative_subsequence Scale.upper_sim Scale.lower_tx Scale.small_pos Scale.Gamma_range|正概率子序列的带常数对数界，端点和极限顺序。
+capacity|370-382|PROVED|Scale.curve_of_first Scale.threshold_limsup Scale.mean_positive Scale.exp_mean_distance Scale.near_left Scale.encoder_concentration @T11|固定偏移下的尾概率极限上界、矩正部和绝对偏差趋零，编码器集中。没有交换最大化与极限。
+capacity|384-386|REUSE|@E3 @E4|有界族和单个发散偏移各有反例。
+capacity|387-392|PROVED|Scale.zero_cut Scale.one_offset_zero|零率时单一正偏移的有限不等式与双向判据。
+capacity|394-398|REUSE|Scale.iid_moving @C8|无记忆情形的固定正偏移。
+capacity|399-404|PROVED|Scale.at_Dp Scale.psi_extreme Scale.capacity_order @L11|幂和的极值方向由阶数决定，正阶信息容量的标尺校准。
+capacity|419-421|BACKGROUND||乘积律相关文献，不依赖其结论。
+capacity|423-433|PROVED|Scale.sum_expr Scale.sum_realize Scale.mix_two Scale.mix_unique Scale.Dp_direct Scale.Dp_ref|直和混合式、两种极值方向、达到及唯一混合权重。唯一性用严格凸性。
+capacity|434-440|PROVED|Scale.normalize_law Scale.psi_conditional Scale.psi_indep Scale.Dp_product|按首个输出归一、独立先验达到，处理零项。
+capacity|441-453|PROVED|Scale.round_law Scale.rounded_gap Scale.slope_bound Scale.root_bound Scale.root_deriv Scale.tend_Droot Scale.uniform_derivative Scale.derivative_one Scale.continuousAt_Dp|逐点取整支配、共同的导数常数和消失列的连续延拓。一阶差商对输入律一致，传递到极值。
+capacity|468-481|REUSE|Scale.iid_inputs Scale.iid_rate Scale.Cp_iid Scale.moving_order Scale.iid_moving Scale.iid_first Scale.strict_rates Scale.sim_fail @C8|独立重复、变阶逼近、传输与模拟两侧，阈值按严格上极限和下极限。
+capacity|483-493|REUSE|@C8 @T9 @L11 Scale.capacity_order|无记忆序列的区间退化，按容量排序，标签尺度上的两条运算律。
+app_limits|1-22|PROVED|Scale.Prediction.E Scale.Prediction.optimal Scale.Prediction.D_limit Scale.Prediction.width_limit Scale.Prediction.budget_prediction|任意预测器允许无界，先对题取上确界，再取块长上极限，最后对整条可逆信道序列取上确界，原预测器精确误差和所有预测器下确界。
+app_limits|24-39|PROVED|Scale.Prediction.edge_mono Scale.Prediction.edge_upper Scale.Prediction.lower Scale.Prediction.select_blocks Scale.Prediction.bad_blocks Scale.Prediction.fill @C7|两侧包络、可选扰动的中点上界、任意给定预测器的坏子序列和填充。没有要求扰动为零时取得最优值。
+app_limits|40-43|REUSE|@E3 @E4|有限范围的固定偏移、单个发散偏移各自都不充分。
+conclusion|1-14|REUSE|Rank.Colors.late_failure Block.W_support Block.W_product|开场问题及逐坐标答案必然正确。
+conclusion|16-26|PROVED|Block.disjoint Block.many_four Block.equal_mass many_lists budget|块长 n 的两个渠道，任意降序先验与均匀特化。统一编码达到每个列表预算。
+conclusion|28-35|PROVED|Block.action Block.point_score Block.simulation|逐坐标置换的传递作用和错误率等式。
+conclusion|37-48|PROVED|Block.count_suffix Block.short Block.first_bound Block.coverage_gap Block.closing_gap Block.single|后缀计数、首坐标漏覆盖、全部正块长的六分之一下界与单块等号。
+conclusion|50-57|REUSE|Block.column Block.row Block.miss Block.lower Block.upper Block.unit|均匀输入与答案的正确比例，独立抽样下界和计数上界。
+conclusion|58-63|PROVED|Block.high Block.extra_limit Block.expected_misses Block.miss_lt_one Block.exact_cover Block.exact_bits|任意附加位的指数界，原稿向上取整预算下精确仿真，另得 n 加三加 log n 位的上界。
+conclusion|65-68|REUSE|@T9|调整量词前的固定信道区间。
+conclusion|76-89|PROVED|Block.low_exact Block.high Block.both_ends Block.step Block.choose_budget Block.interval_strong|两个预算端点、删一项的增量界和任意极限的整数选择。
+conclusion|97-99|REUSE|@T12 Block.interval_domain|任意校准形式均赋值一，成功极限遍历闭单位区间。
+capacity|167-183|PROVED|Scale.Retained.lottery Scale.Retained.acceptance Scale.Retained.independent Scale.Retained.ok_avg Scale.Retained.clash Scale.Retained.relabel Scale.Retained.decode Scale.Retained.decode_wins Scale.Retained.before_interference Scale.Retained.construction|逐层在所有等势子集中独立均匀抽取。局部标签是双射，按层序译码。对任意固定输出，命中与先前一层同时接收的概率为乘积。原码无干扰成功率在平均后精确保留，有确定选择达到至少平均值。
+measurement|460-466|PROVED|Rank.Allocation.timesWeight Rank.Allocation.scaled_factor Rank.Allocation.unit_increment Rank.Allocation.log_substitution|任一非负非零列表整体乘正数 t，优化因子乘 t，取底二对数后增量为 log₂ t。不等式在相同后续块下仍成立。含 ρ≤−1。

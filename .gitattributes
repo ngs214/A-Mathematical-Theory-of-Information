@@ -1,0 +1,6 @@
+# Preserve the audited submission byte for byte on every platform.
+lean/** -text
+*.zip binary
+*.pdf binary
+*.woff2 binary
+*.png binary

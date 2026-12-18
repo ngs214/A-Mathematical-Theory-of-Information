@@ -1,0 +1,94 @@
+introduction|80-80|PROVED|Triangle.all_overlaps Triangle.impossible Tables.two_questions|三对的局部相容和两常值回答强迫三行相同，第三回答无法生成。
+introduction|82-82|PROVED|Triangle.forced_edge Triangle.two_edges Triangle.no_join_tree Tables.join_compatibility Tables.local_global|三点各强迫一边，三顶点树仅有两边。一般连接树局部充要及邻边足够。
+introduction|82-82|BACKGROUND||关于边缘分布延拓的外部历史对照不用于证明。
+introduction|84-84|PROVED|Triangle.A Triangle.J Triangle.no_realization|均匀抽一对后再回答指定问题，没有独立实验在每道决策给出相同增量。
+introduction|86-86|PROVED|Triangle.asks_twice Triangle.half Triangle.side_equiv Triangle.double_equiv Triangle.double_gain Triangle.incomparable|第二次独立抽样一半重复，另一半交集是单点。条件及联合实验双向等价，孤立时两个方向均不可模拟。
+composition|3-22|PROVED|weighted weighted_dot max_weighted OneBit.individual OneBit.questions_value|独立抽题等价于对回答向量计加权收益，各题最优相同仍可能需要不同编码。
+composition|24-36|REUSE|@P4 max_weighted component_score|共同编码、共享随机性与逐题规则等价于单个回答表策略，权和最大值可达。
+composition|37-42|PROVED|guarantee_geometry simultaneous Scale.projection_inner Scale.projection_le Scale.nearest_separator|非负保证向量集紧、凸、向下封闭。不可行则存在权向量分离。ScaleProjection 验证原文的最近点证明，simultaneous 另以有限极小极大证明。
+composition|45-54|PROVED|OneBit.informed_perfect OneBit.point_perfect OneBit.individual|四点六对均匀，各题预先告知时一比特可满分，四点信道共享上报点可同时满分。
+composition|56-64|PROVED|OneBit.forced OneBit.complement_loss OneBit.eleven OneBit.exceptional OneBit.coin_sim OneBit.coin_score OneBit.questions_value|两表形式受强迫，补对失分，固定种子至多十一项正确。指定表仅在 24 切换，公平随机使两题均得 11/12，优化值相等。
+composition|66-101|REUSE|@D4 Tables.On Tables.Supplies Tables.Equivalent Tables.support|编码先于问题，支撑外不约束，比较只用输出核。
+composition|103-114|PROVED|Tables.Table Tables.Feasible Tables.constraints_product Tables.row_data Tables.feasible_nonempty Tables.marginal|表的核按行分解为非空紧凸集之积，独立读出构造可行点。
+composition|116-125|REUSE|@L4 Tables.table_marginal|独立生成表及投影反向读出。
+composition|126-139|PROVED|Tables.Least Tables.least_iff|逐支撑最少信息共同表征存在当且仅当存在逐支撑由所有可行表模拟的可行表。
+composition|141-150|PROVED|Tables.excessive|两问题一常值一完整披露的最少信息表仍多披露。与稳健聚合文献的联系仅为背景。
+composition|152-168|REUSE|@D5 @P5 Tables.Independent Tables.compatible_table|表的条件独立性和精确模拟等价。
+composition|170-179|PROVED|Tables.posterior_transfer Tables.posterior_loss Tables.regeneration_iff|期望后验塔式、平方损失、等号当且仅当按原联合律反向重建。对零质量输出任取回退核。
+composition|181-228|REUSE|@P5 Tables.criteria Tables.coeff_feasible Tables.family_criterion Tables.minimum Tables.optimal_compatible Tables.post_le_one Tables.score_cont|系数系统、最小值和判据，空事件逐项夹逼。
+composition|232-244|PROVED|Tables.everywhere Tables.overlap Tables.two_questions Tables.paste|全支撑、交叠限制、两问题充要和空交拼接。
+composition|246-249|PROVED|Tables.merge|两族的全部交叠等于一对交叠即可拼接，分割图的边关系可任取空关系。
+composition|251-259|BACKGROUND||边缘分布和 Torgersen 的历史文献对照，未作为证明依赖。
+composition|261-270|PROVED|Tables.Tree Tables.Join Tables.join_iff_cuts Tables.merge|连接子树与逐边切割条件等价，整侧拼接。
+composition|272-304|REUSE|@T6 Tables.coupling Tables.paste Tables.inductive_compatibility Tables.no_tree|正向以反向重建拼接，反向用替代环路或缺失单纯形的构造，详见 Tables.md。
+composition|308-314|REUSE|Tables.Compatible Tables.Admits|逐分支独立实现等价于同一个核在全部支撑双向模拟，即定义。
+composition|319-342|PROVED|Profile.increment Profile.chain Scale.nonnegative_increment Bayes.nonnegative_increment|两模型最优决策增量、保留原信息时非负、链式分解。
+composition|344-353|PROVED|Profile.cancel Profile.gain Scale.exact_gain Bayes.exact_gain Profile.discrepancy_eq|相同背景抵消，单向最大值是损失，绝对值上确界为双向最大损失。
+composition|355-374|PROVED|Scale.increment_iff Bayes.increment_iff Profile.monotone_gain Tables.excessive|逐题精确增量等价于双向替换，充分只要求单向。
+composition|376-398|PROVED|Profile.sufficient Profile.radius Scale.supplements_eq Bayes.supplements_iff Profile.radius_eq|两模型固定同一补充核，充分集与半径的等价公式。
+composition|400-447|REUSE|@E1 Triangle.all_overlaps Triangle.gains Triangle.desired Triangle.lower Triangle.forward_error Triangle.backward_error Triangle.reverse_weights Triangle.radius_triangle|三角例支撑、两测试、逐行误差及半径。
+composition|449-452|PROVED|Triangle.impossible Triangle.no_realization|允许联合处理仍不能精确实现。
+measurement|97-110|PROVED|Agg.completion Agg.C_min Agg.completion_unit Agg.expectedTest_min|加权完成时间及全排列最小值。逐次加一的测试费用含成功测试，概率权重单位时长下给出猜测期望。
+measurement|111-135|REUSE|@P2 Agg.floor_achieved Agg.curve_min|顺序、逐对下界、跨列表费用和阈值保留集合。
+measurement|137-144|PROVED|Agg.minimal|所有扩表增量相等当且仅当非负单价曲线相等。
+measurement|145-147|PROVED|Agg.curve_counterexample|两表曲线相同而成本分别四和三。
+measurement|149-152|PROVED|Agg.choice_eq Agg.curve_min|任意位置子集上的弃留决策。
+measurement|154-162|PROVED|Agg.moment Agg.slopes Agg.jump Agg.curve_integral Agg.invisible Agg.lost_at_zero|有限原子测度按测试函数的加权求和实现。用真实左右导数恢复每一原子、展示零权不可见性并以总时长恢复零原子。
+measurement|164-173|PROVED|Agg.moment_add Agg.odds_mul Agg.moment_tensor Agg.curve_append Agg.tensor_curve Agg.tensor_congr|曲线拼接、乘积推前与按另表原子积分，证明对等价输入的替换不变性。
+measurement|177-188|PROVED|Agg.initial Agg.full Agg.price_limit Agg.total_append Agg.top_append Agg.count|单位时长下初始斜率、极限和首次达到价格依次恢复数量、总量和最大值，拼接封闭。
+measurement|190-204|PROVED|Agg.max_axioms Agg.count_axioms Agg.total_axioms Agg.axA_iff Agg.logHomo|三种对数分数满足双公理，局部有界尺度同态为线性。
+measurement|206-209|PROVED|Agg.double_triple Agg.max_axioms Agg.total_axioms Agg.count_axioms|正统计量的两倍三倍混合界。
+measurement|212-219|PROVED|Agg.AxB Agg.AxB.many|任意有限非空块列的统一上下界。
+measurement|221-224|PROVED|Agg.mean_stability Agg.means|等长替换时对数均值稳定，变长后得到三分之四与二分之三的反例。
+measurement|226-235|PROVED|Agg.AxB.order|含任一侧空上下文的保序，双向即同分替换。
+measurement|237-249|PROVED|Agg.AxB.change Agg.AxB.scaleLaw Agg.AxB.tensor Agg.duplicate_two Agg.mult_S Agg.S_add|共同增量、整体缩放、张量加法、两种倍增、S 的乘法及拼接加法。
+measurement|251-279|REUSE|@T2 Agg.axB_of_scale Agg.ones_mul Agg.ones_le Agg.ones_log Agg.equal_length_bound Agg.val_add|充要条件的证明步骤。等长稳定式显式给出任意坐标界。用上下有理切分直接证明加法。
+measurement|281-285|PROVED|Agg.binary_assoc Agg.binary_continuous Agg.binary_homogeneous|正实二元运算连续、齐次、结合。引用的分类为背景。
+measurement|287-297|PROVED|Agg.Round Agg.binary_round Agg.normalize Agg.phi_zero Agg.phi_reciprocal|逐个候选任择复制或倍重的绝对最坏增量含取得，及归一化、零阶、倒数。
+measurement|299-311|PROVED|Agg.exchange_price Agg.term_ratio Agg.Z_exchange|两代价交换的曲线和矩反射。
+measurement|313-360|REUSE|@P3 Agg.Admissible.repr Agg.Admissible.add Agg.Admissible.mul Agg.Admissible.power Agg.Admissible.single|正单项、比例拆分、替换、单位变化和局部上界给出唯一幂分数。
+measurement|362-370|PROVED|Agg.paired_integral Agg.term_prod Agg.Z_append Agg.Z_tensor|正二元列表各实阶积分与拼接、乘积公式。
+measurement|372-374|BACKGROUND||他人的半环同态分类为背景。
+measurement|374-376|REUSE|@P3 Agg.Admissible.sum Agg.Z_admissible Agg.Z_append Agg.Z_tensor|替换、比例拆分与单位变化得到幂和分类，故对全部实数阶的正二元列表满足前述拼接与乘积式。
+measurement|378-386|PROVED|Agg.unit_cost Agg.Z_change Agg.log_doubling Agg.Z_symmetry Agg.sqrt_score|单位保留价格、换单位、倍增及唯一交换对称分数。
+measurement|388-400|PROVED|Agg.zExt Agg.endpoints Agg.zero_limit Agg.first_slope Agg.zero_event|零概率与端点约定、零右极限、斜率、不可见质量及最大事件。
+measurement|402-412|PROVED|Agg.z_swap Agg.price_sign Agg.ratio_bound Agg.interior Agg.exterior|任意概率向量含无穷值的全部非端点实数阶严格符号，支撑上比值期望。
+measurement|412-417|PROVED|Agg.D1 Agg.KL_positive Agg.KL_same Agg.KL_integral Agg.KL_infinite Agg.KL_area|相对熵严格性与可积和无穷两种情况下的真实面积表示。
+app_measurement|134-155|REUSE|@C9 Agg.insertion_prices Agg.recovery Agg.mean_area|正后验支撑补零回到真实插入问题，均匀误差与面积收敛及互信息恒等式。
+app_measurement|156-177|PROVED|Agg.signed Agg.isometry Agg.psi_lipschitz Agg.area_bound Agg.price_bounds Agg.price_finite|对数价格轴上的有符号、绝对面积及逐长度误差与一致 Lipschitz 界。
+app_measurement|179-186|PROVED|Agg.gap_TV Agg.mean_area Agg.limit_saving|单位价差为总变差，均值面积与平均节省极限。
+app_measurement|188-189|BACKGROUND|Agg.KL_area|面积解释的历史引文。
+app_measurement|191-201|PROVED|Agg.ratio_range Agg.rank_compact Agg.row_L1 Agg.power_lip Agg.power_limit_eq Agg.price_moments|条件于每个有正质量的输出，真实排名幂矩在任意正紧区间上一致趋于条件幂和，允许平局。
+app_measurement|203-212|PROVED|Agg.bayes Agg.joint Agg.post_power Agg.post_Psi|每个输出先取根再平均还原编码量。零输入与零输出质量均保留。
+app_measurement|3-10|REUSE|@L3 Rank.schedule_mean Rank.power_priority_iff Rank.scale_priority|任意独立辅助与指定辅助的调度和最优性。
+app_measurement|11-22|PROVED|Rank.Sharp.mu Rank.Sharp.nu Rank.Sharp.share_aux Rank.Sharp.mu_product Rank.Sharp.defect_ratio Rank.defect_nonneg|两种份额归一化、乘积分布幂归一与名次缺陷的比值公式。
+app_measurement|23-31|PROVED|Rank.Sharp.mult_V Rank.defect_moment Rank.moment_ratio Rank.Sharp.z_defect Rank.Sharp.shortfall_power|乘法抵消和精确有限矩比，含原稿以 Z 表示的等式。
+app_measurement|32-37|PROVED|Agg.price_sign Rank.harmonic_aux Rank.row_zero_gap Rank.Sharp.mean_log|严格符号、统一误差及零阶短缺等于对数比减相对熵。
+app_measurement|39-46|PROVED|Rank.gap_eq Rank.Sharp.match_iff Rank.Sharp.match_defect Rank.fac_full Rank.fac_step Rank.penultimate Rank.harmonic_equality Rank.harmonic_strict|各后验满支撑、两份额相等与缺陷恒定等价，单表等号分布及截断长度大于一时排除倒数第二项。
+app_measurement|48-53|BACKGROUND|@L3|单表不等式和等号律的既有文献归属及另一推导说明。
+app_measurement|56-67|PROVED|Rank.Sharp.Trial Rank.Sharp.half_sharp Rank.Sharp.both_sharp|任意有限观察、任意平局次序下，单侧两符号的极大值与双侧精确上确界，量化所有支撑至多 d 的联合律。
+app_measurement|68-68|PROVED|Rank.Sharp.no_attainment|支撑上限 d 至少三时双侧严格。
+app_measurement|69-74|PROVED|Rank.paired_Lr Rank.Sharp.small Rank.Sharp.uniformP Rank.Sharp.slow Rank.Sharp.growing|固定法则的任意实 r≥1 阶收敛，依概率、幂矩、绝对指数超额的逐项一致收敛分别等价于对数字母数比趋零。
+app_measurement|76-79|PROVED|Rank.Sharp.Trial.half_bound Rank.Sharp.Trial.both_bound Rank.Sharp.perfect_D Rank.Sharp.half_attain Rank.Sharp.Trial.flip|全知与常量观察对任意满支撑律取得单侧上界，交换翻号。
+app_measurement|81-92|PROVED|Rank.Sharp.paired Rank.Sharp.joint_see Rank.Sharp.observe Rank.Sharp.given Rank.Sharp.R_cap Rank.Sharp.R_exact Rank.Sharp.D_heavy Rank.Sharp.D_light Rank.Sharp.heavy_min|以布尔位交换两次观察，等同原稿三分支抽样。核归一、后验、头部精确名次与缺陷较小值。
+app_measurement|93-101|PROVED|Rank.Sharp.both_exact Rank.Sharp.near_exact Rank.Sharp.near_lower Rank.Sharp.singleton|精确 ε 公式以减一后的量表示，右极限逼近，单元素两缺陷恒为零。
+app_measurement|103-117|PROVED|Rank.Sharp.extremal Rank.Sharp.first_rank Rank.Sharp.integer_ratio Rank.Sharp.minimal_first Rank.Sharp.unique_first Rank.Sharp.rare_first Rank.Sharp.first_prob Rank.Sharp.no_attainment|等号强制满支撑与公共最小零，首位整比、最小质量、唯一秩及每侧概率至多 1/d。
+app_measurement|119-120|PROVED|Rank.power_excess Rank.Sharp.exp_small Rank.Sharp.small_Lr|任意实 r≥1 的全局指数比较与充分方向。
+app_measurement|122-131|PROVED|Rank.Sharp.not_slow Rank.Sharp.lights Rank.Sharp.light_bound Rank.Sharp.light_error Rank.Sharp.harmonic_tail Rank.Sharp.light_probability Rank.Sharp.tail_lower Rank.Sharp.truncated_lower Rank.Sharp.tail_liminf Rank.Sharp.slow_of_uniform|抽取严格递增子列，单重多轻律的名次、概率精确公式和子列下极限不低于 min(η,1)/4，一致收敛必要性。
+app_observations|12-24|PROVED|Tables.RegularFaces.charge Tables.RegularFaces.valid Tables.RegularFaces.Answer Tables.RegularFaces.extend Tables.RegularFaces.small_valid Tables.RegularFaces.onto Tables.RegularFaces.uniform_overlap Tables.RegularFaces.level_bij Tables.RegularFaces.level_mod|每个字母的余数与二值坐标等价编码所有 2d 个整数。投影的像恰为交集中所含面的合同式解，平移双射给出等概率。当交集不含面时所有字符串均匀。
+app_observations|26-35|PROVED|Tables.RegularFaces.uniform_coord Tables.RegularFaces.priceMean Tables.RegularFaces.norm_level Tables.RegularFaces.channel Tables.RegularFaces.row Tables.RegularFaces.projected Tables.RegularFaces.conditional Tables.RegularFaces.sufficient Tables.RegularFaces.overlapping|原文指数倾斜和精确归一常数，每个重叠上的投影同律、条件回复核及双方充分。
+app_observations|37-54|PROVED|Tables.RegularFaces.floor_sum Tables.RegularFaces.balance Tables.RegularFaces.no_labels Tables.RegularFaces.inconsistent Tables.RegularFaces.impossible|任意相容表示的非零列在连通核心上传播为正，逐面常数乘幂、对数向下取整后逐面合同式保持。按状态与面双重计数，余数零与一矛盾。
+app_observations|55-63|PROVED|Tables.RegularFaces.switched Tables.RegularFaces.switch Tables.RegularFaces.distinct Tables.RegularFaces.count_level Tables.RegularFaces.split Tables.RegularFaces.levels_close|原约束字符串加 d 模 2d、原始行互异与分级重数的直接版本。对每个非空支持接入统一拆分定理，精确分母 MZ_r 与各级重数 M/(2d)，统一选有理数趋近。
+measurement|46-57|PROVED|Rank.fair_ratios Rank.fair_supremum|公平比特在全体有限初始搜索上的平均秩倍率上确界为二，且有限情形严格不取到。
+measurement|97-105|PROVED|Agg.bill Agg.bill_eq Agg.prefix_min|以位置 j 截出的前 j 项时长和逐项计费，证明与开始时间递推定义相等并在所有排列中取到最小。
+measurement|195-204|PROVED|Agg.singleton_scale|单项换单位的分数差显式为 a log₂ t。
+measurement|337-357|PROVED|Agg.Admissible.separate Agg.Admissible.scaled Agg.Admissible.from_ratio|M048–M050 逐式验证任意二元分数的单项和、两次乘积替换、单位归一化比例关系。
+measurement|396-400|PROVED|Agg.invisible_probability Agg.zero_event|具体取事件 P_i=0 的 Q 概率即端点跳跃，逐事件上界达成。
+measurement|424-432|PROVED|Rank.supportMax Rank.supportMax_spec|正支撑后验大小的最大值、取得与正性。
+measurement|434-450|PROVED|Rank.schedule_factor Rank.schedule_floor|任意正份额、任意辅助、任意合法调度及任意实数阶，实际最优矩和该调度的矩均满足写成乘积分离形式的有符号上下界。
+measurement|451-466|PROVED|Rank.Allocation.A Rank.Allocation.optimize Rank.Allocation.block_optimize Rank.Allocation.A_replace Rank.Allocation.A_order Rank.Allocation.A_single|严格正份额的优化因子和块分配后的上下确界、单项换元、拼接保序及尺度律，包括 ρ≤−1 时可能不取到的上确界。
+measurement|483-484|PROVED|Rank.schedule_entropy|实际调度本身满足平均对数秩的熵上界。
+measurement|570-581|PROVED|Rank.uniform_winner Rank.exact_low_squeeze Rank.sPower_average Rank.finer_shortfall|均匀辅助下有最优次序使最大行在先。显式给出幂和比上界、倒数加权平均及先按 1/绝对阶数缩放再放宽到调和比的两级短缺界。
+measurement|582-583|PROVED|Rank.orders_uniform|支撑上限给定后同时对所有实数阶和所有允许有限后验族成立的一致收敛。
+measurement|585-592|PROVED|Rank.costOf Rank.productCost Rank.product_cost|M065 中间量明确取两独立秩的乘积并在条件观察上先平均，成本对全部阶数相加且不超过真实联合猜测成本。
+measurement|602-605|PROVED|Rank.layered Rank.layered_fair Rank.distinct_increments|Li 分层熵按所引文献定义 1 的有限支撑和定义。初始任务确定时加入独立公平位，平均 log₂ 秩增量 1/2，分层熵增量 1，故有限增量可不同。引用他人上确界的历史叙述仅作背景。
